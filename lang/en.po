@@ -1,0 +1,2998 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+"X-Language-Name: English\n"
+"X-Windows-LCID: 0x0409\n"
+"X-Decimal-Separator: .\n"
+
+#: src/agent.rs:51
+#: src/gui/actions.rs:394
+#: src/gui/mod.rs:2299
+msgid "Descargar"
+msgstr "Download"
+
+#: src/agent.rs:52
+#: src/gui/actions.rs:444
+#: src/gui/mod.rs:2300
+msgid "Instalar"
+msgstr "Install"
+
+#: src/agent.rs:53
+#: src/gui/actions.rs:468
+#: src/gui/mod.rs:2302
+msgid "Desinstalar"
+msgstr "Uninstall"
+
+#: src/agent.rs:54
+msgid "Descargar (manual)"
+msgstr "Download (manual)"
+
+#: src/agent.rs:55
+msgid "Instalar (manual)"
+msgstr "Install (manual)"
+
+#: src/agent.rs:56
+msgid "Desinstalar (manual)"
+msgstr "Uninstall (manual)"
+
+#: src/agent.rs:212
+msgid "no se pudo iniciar el agente COM: {e}"
+msgstr "could not start the COM agent: {e}"
+
+#: src/agent.rs:370
+#: src/agent.rs:799
+msgid "no se instaló porque falló la descarga"
+msgstr "not installed because the download failed"
+
+#: src/agent.rs:414
+msgid "Windows Update no responde ({why}); se intenta recuperar"
+msgstr "Windows Update is not responding ({why}); trying to recover"
+
+#: src/agent.rs:424
+msgid "Windows está instalando actualizaciones; no se reinicia el servicio, solo se vuelve a conectar"
+msgstr "Windows is installing updates; the service is not restarted, only reconnected"
+
+#: src/agent.rs:431
+msgid "Servicio Windows Update reiniciado: {}"
+msgstr "Windows Update service restarted: {}"
+
+#: src/agent.rs:433
+msgid "No se pudo reiniciar Windows Update: {e}"
+msgstr "Could not restart Windows Update: {e}"
+
+#: src/agent.rs:438
+msgid "Sin permisos de administrador no se reinicia el servicio; solo se vuelve a conectar"
+msgstr "Without administrator rights the service is not restarted; only reconnecting"
+
+#: src/agent.rs:499
+#: src/agent.rs:903
+msgid ""
+"{e}\n"
+"\n"
+"Windows Update dejó de responder: {tail}."
+msgstr ""
+"{e}\n"
+"\n"
+"Windows Update stopped responding; it {tail}."
+
+#: src/agent.rs:509
+msgid "no se pudo recuperar ({m})"
+msgstr "could not be recovered ({m})"
+
+#: src/agent.rs:515
+msgid "Se vuelve a buscar actualizaciones"
+msgstr "Searching for updates again"
+
+#: src/agent.rs:522
+msgid "se ha recuperado y se ha vuelto a buscar; puedes reintentar"
+msgstr "has been recovered and the search was repeated; you can retry"
+
+#: src/agent.rs:524
+msgid "se ha recuperado; vuelve a buscar antes de reintentar"
+msgstr "has been recovered; search again before retrying"
+
+#: src/agent.rs:598
+msgid "Se repite la búsqueda"
+msgstr "Repeating the search"
+
+#: src/agent.rs:602
+msgid ""
+"{why}\n"
+"\n"
+"Windows Update no responde y no se pudo recuperar: {m}"
+msgstr ""
+"{why}\n"
+"\n"
+"Windows Update is not responding and could not be recovered: {m}"
+
+#: src/agent.rs:662
+#: src/gui/nav.rs:150
+msgid "No se pudo descargar wsusscn2.cab: {e}"
+msgstr "Could not download wsusscn2.cab: {e}"
+
+#: src/agent.rs:667
+msgid ""
+"No existe el catálogo offline {}.\n"
+"Descarga wsusscn2.cab o desactiva el modo offline."
+msgstr ""
+"The offline catalog {} does not exist.\n"
+"Download wsusscn2.cab or turn off offline mode."
+
+#: src/agent.rs:697
+msgid "No hay resultados de búsqueda cargados; busca actualizaciones primero."
+msgstr "No search results loaded; search for updates first."
+
+#: src/agent.rs:702
+#: src/wu.rs:1372
+#: src/wu.rs:1385
+msgid "ninguna actualizacion seleccionada"
+msgstr "no update selected"
+
+#: src/agent.rs:713
+msgid "No se encontró la actualización en la última búsqueda. Vuelve a buscar e inténtalo de nuevo."
+msgstr "The update was not found in the last search. Search again and try again."
+
+#: src/agent.rs:782
+msgid "descargada; no se instaló porque se canceló"
+msgstr "downloaded; not installed because it was cancelled"
+
+#: src/agent.rs:797
+msgid "descargada; no se instaló porque falló la descarga de otras"
+msgstr "downloaded; not installed because other downloads failed"
+
+#: src/agent.rs:831
+#: src/wu.rs:1431
+msgid "Windows Update no permite desinstalarla; prueba con el modo manual (wusa) o desde Configuración."
+msgstr "Windows Update does not allow uninstalling it; try manual mode (wusa) or Settings."
+
+#: src/agent.rs:991
+msgid "operación manual no válida"
+msgstr "invalid manual operation"
+
+#: src/config.rs:426
+msgid "{} pasa por un enlace o una unión; como administrador no se guarda ahí"
+msgstr "{} goes through a link or junction; as administrator nothing is saved there"
+
+#: src/config.rs:432
+msgid "no se pudo leer {}; no se guarda para no perder la lista negra"
+msgstr "could not read {}; not saving so the blacklist is not lost"
+
+#: src/diag.rs:49
+msgid "El almacen de componentes no tiene piezas que la actualizacion necesita: {} componentes no encontrados ({} marcas de manifiesto corrupto). Causa habitual: una limpieza de componentes (DISM /StartComponentCleanup o cleanmgr 'Actualizaciones de Windows')."
+msgstr "The component store is missing pieces the update needs: {} components not found ({} corrupt manifest marks). Usual cause: a component cleanup (DISM /StartComponentCleanup or cleanmgr 'Windows Update Cleanup')."
+
+#: src/diag.rs:55
+msgid "Pasos: mirar la ultima fase -> DISM /Online /Cleanup-Image /RestoreHealth y sfc /scannow (admin) -> si DISM devuelve 0x800F0915, restaurar con fuente (/Source:WIM:...) o reparacion in-place con ISO de la misma version."
+msgstr "Steps: check the last phase -> DISM /Online /Cleanup-Image /RestoreHealth and sfc /scannow (admin) -> if DISM returns 0x800F0915, restore from a source (/Source:WIM:...) or do an in-place repair with an ISO of the same version."
+
+#: src/diag.rs:64
+msgid "La reparacion automatica (Detect and repair) no encuentra contenido en Windows Update: reparacion online agotada."
+msgstr "Automatic repair (Detect and repair) cannot find the content on Windows Update: online repair has run out of options."
+
+#: src/diag.rs:70
+msgid "Hay referencias a ensamblados inexistentes (ERROR_SXS_ASSEMBLY_NOT_FOUND x{}): suele ser un paquete a medio aplicar que no se puede desinstalar."
+msgstr "There are references to missing assemblies (ERROR_SXS_ASSEMBLY_NOT_FOUND x{}): usually a half-applied package that cannot be uninstalled."
+
+#: src/diag.rs:76
+msgid "CBS tenia marcados para quitar: {}"
+msgstr "CBS had marked for removal: {}"
+
+#: src/diag.rs:83
+msgid "No se han encontrado errores conocidos en el registro analizado."
+msgstr "No known errors were found in the analyzed log."
+
+#: src/errors.rs:14
+msgid "sin descripción en la tabla de errores de Windows Update"
+msgstr "no description in the Windows Update error table"
+
+#: src/errors.rs:20
+msgid ""
+"CBS_E_SOURCE_MISSING / CBS_E_NOT_FOUND: al almacen de componentes le faltan piezas que la actualizacion necesita.\n"
+"Pasos: 1) revisar C:\\Windows\\Logs\\CBS\\CBS.log (buscar el id de la actualizacion, p.ej. 0x800f081f / 'Could not find ... in package');\n"
+"2) DISM /Online /Cleanup-Image /RestoreHealth y sfc /scannow (admin);\n"
+"3) si DISM devuelve 0x800f0915, restaurar con una fuente (/Source:WIM:...) o reparacion in-place con ISO."
+msgstr ""
+"CBS_E_SOURCE_MISSING / CBS_E_NOT_FOUND: the component store is missing pieces the update needs.\n"
+"Steps: 1) check C:\\Windows\\Logs\\CBS\\CBS.log (search for the update id, e.g. 0x800f081f / 'Could not find ... in package');\n"
+"2) DISM /Online /Cleanup-Image /RestoreHealth and sfc /scannow (admin);\n"
+"3) if DISM returns 0x800f0915, restore from a source (/Source:WIM:...) or do an in-place repair with an ISO."
+
+#: src/errors.rs:26
+msgid ""
+"CBS_E_REPAIR_CONTENT_MISSING: Windows no encuentra en Windows Update el contenido para reparar el almacen.\n"
+"Requiere fuente: DISM /Online /Cleanup-Image /RestoreHealth /Source:WIM:<install.wim>:1 /LimitAccess, o reparacion in-place con ISO de la misma version."
+msgstr ""
+"CBS_E_REPAIR_CONTENT_MISSING: Windows cannot find the content to repair the store on Windows Update.\n"
+"A source is required: DISM /Online /Cleanup-Image /RestoreHealth /Source:WIM:<install.wim>:1 /LimitAccess, or an in-place repair with an ISO of the same version."
+
+#: src/errors.rs:30
+msgid "ERROR_SXS_ASSEMBLY_NOT_FOUND: se referencia un ensamblado que ya no existe en WinSxS. Suele acompanar a un paquete a medio aplicar; no se puede desinstalar."
+msgstr "ERROR_SXS_ASSEMBLY_NOT_FOUND: an assembly that no longer exists in WinSxS is referenced. It usually comes with a half-applied package; it cannot be uninstalled."
+
+#: src/errors.rs:33
+msgid ""
+"WU_E_INSTALL_NOT_ALLOWED: Windows Update ya esta haciendo otra operacion. Puede ser una que se cancelo y que Windows aun no ha terminado (ferreupd la deja de esperar a los 10 minutos), una instalacion de Windows o un reinicio pendiente.\n"
+"Espera unos minutos y vuelve a intentarlo; si sigue, reinicia el equipo."
+msgstr ""
+"WU_E_INSTALL_NOT_ALLOWED: Windows Update is already running another operation. It may be one that was cancelled and that Windows has not finished yet (ferreupd stops waiting for it after 10 minutes), a Windows installation or a pending restart.\n"
+"Wait a few minutes and try again; if it persists, restart the computer."
+
+#: src/errors.rs:37
+msgid "WU_E_ALL_UPDATES_FAILED: todas las actualizaciones de la operacion fallaron (mirar el error por actualizacion)."
+msgstr "WU_E_ALL_UPDATES_FAILED: all updates in the operation failed (check the error of each update)."
+
+#: src/errors.rs:40
+msgid "WU_E_NOT_ADMIN / falta de permisos: la operacion de descarga/instalacion requiere ejecutar como administrador."
+msgstr "WU_E_NOT_ADMIN / insufficient permissions: the download/install operation must be run as administrator."
+
+#: src/errors.rs:43
+msgid "WU_E_PT_HTTP_STATUS_FORBIDDEN: el servidor respondio 403 a la descarga (proxy/filtro o servidor de update)."
+msgstr "WU_E_PT_HTTP_STATUS_FORBIDDEN: the server answered 403 to the download (proxy/filter or update server)."
+
+#: src/errors.rs:46
+msgid "WU_E_PT_HTTP_STATUS_SERVICE_UNAVAIL: el servicio de update no esta disponible temporalmente (503)."
+msgstr "WU_E_PT_HTTP_STATUS_SERVICE_UNAVAIL: the update service is temporarily unavailable (503)."
+
+#: src/errors.rs:49
+msgid "E_ACCESSDENIED: acceso denegado (permisos o carpeta en uso, p.ej. C:\\Windows\\SoftwareDistribution)."
+msgstr "E_ACCESSDENIED: access denied (permissions or folder in use, e.g. C:\\Windows\\SoftwareDistribution)."
+
+#: src/errors.rs:53
+msgid "CBS_E_DEPENDENCY_NOT_FOUND: falta un paquete del que depende la actualizacion."
+msgstr "CBS_E_DEPENDENCY_NOT_FOUND: a package the update depends on is missing."
+
+#: src/errors.rs:55
+msgid "CBS_E_INVALID_PACKAGE: paquete (.mum/.cab) invalido en el almacen."
+msgstr "CBS_E_INVALID_PACKAGE: invalid package (.mum/.cab) in the store."
+
+#: src/errors.rs:56
+msgid ""
+"ERROR_SERVICE_DISABLED: el servicio Windows Update (wuauserv) esta deshabilitado.\n"
+"Habilitarlo en la pestana Herramientas de ferreupd, o como administrador: sc config wuauserv start= demand"
+msgstr ""
+"ERROR_SERVICE_DISABLED: the Windows Update service (wuauserv) is disabled.\n"
+"Enable it on the Tools tab in ferreupd, or as administrator: sc config wuauserv start= demand"
+
+#: src/gui/actions.rs:18
+msgid ""
+"Para «{verb}» hacen falta permisos de administrador.\n"
+"\n"
+"¿Reiniciar ferreupd como administrador?"
+msgstr ""
+"“{verb}” requires administrator rights.\n"
+"\n"
+"Restart ferreupd as administrator?"
+
+#: src/gui/actions.rs:45
+msgid "Hay una operación en curso. Espera a que termine para cambiar esta opción."
+msgstr "An operation is in progress. Wait for it to finish before changing this option."
+
+#: src/gui/actions.rs:51
+msgid ""
+"Para «{verb}» hacen falta permisos de administrador.\n"
+"\n"
+"¿Reiniciar ferreupd como administrador para aplicar el cambio?"
+msgstr ""
+"“{verb}” requires administrator rights.\n"
+"\n"
+"Restart ferreupd as administrator to apply the change?"
+
+#: src/gui/actions.rs:93
+msgid "Opción aplicada: {verb} ({})"
+msgstr "Option applied: {verb} ({})"
+
+#: src/gui/actions.rs:94
+msgid "{verb}: aplicado."
+msgstr "{verb}: applied."
+
+#: src/gui/actions.rs:98
+msgid ""
+"No se pudo aplicar:\n"
+"\n"
+"{}"
+msgstr ""
+"Could not apply:\n"
+"\n"
+"{}"
+
+#: src/gui/actions.rs:99
+#: src/gui/options.rs:216
+#: src/gui/results.rs:540
+msgid "ferreupd — Opciones"
+msgstr "ferreupd — Options"
+
+#: src/gui/actions.rs:102
+msgid "Error en opción: {}"
+msgstr "Option error: {}"
+
+#: src/gui/actions.rs:129
+msgid "No se pudo obtener la ruta del ejecutable: {e}"
+msgstr "Could not get the executable path: {e}"
+
+#: src/gui/actions.rs:161
+msgid "No se pudo iniciar como administrador (UAC cancelado o denegado)."
+msgstr "Could not start as administrator (UAC cancelled or denied)."
+
+#: src/gui/actions.rs:174
+msgid "Búsqueda omitida: el servicio Windows Update (wuauserv) está deshabilitado"
+msgstr "Check skipped: the Windows Update service (wuauserv) is disabled"
+
+#: src/gui/actions.rs:178
+msgid "Windows Update está deshabilitado: no se ha buscado. Puedes habilitarlo en Herramientas."
+msgstr "Windows Update is disabled: no check was made. You can enable it in Tools."
+
+#: src/gui/actions.rs:191
+msgid ""
+"\n"
+"\n"
+"Hacen falta permisos de administrador: ferreupd se reiniciará como administrador y buscará después."
+msgstr ""
+"\n"
+"\n"
+"Administrator rights are required: ferreupd will restart as administrator and check afterwards."
+
+#: src/gui/actions.rs:195
+msgid ""
+"El servicio Windows Update (wuauserv) está deshabilitado y la búsqueda fallaría.\n"
+"\n"
+"¿Habilitarlo (inicio manual) y buscar? Podrás volver a deshabilitarlo en Herramientas.{relaunch}"
+msgstr ""
+"The Windows Update service (wuauserv) is disabled and the check would fail.\n"
+"\n"
+"Enable it (manual startup) and check? You can disable it again in Tools.{relaunch}"
+
+#: src/gui/actions.rs:207
+msgid "Búsqueda cancelada: Windows Update está deshabilitado."
+msgstr "Check cancelled: Windows Update is disabled."
+
+#: src/gui/actions.rs:221
+msgid "Servicio Windows Update habilitado (inicio manual) para buscar"
+msgstr "Windows Update service enabled (manual startup) to check"
+
+#: src/gui/actions.rs:230
+msgid ""
+"No se pudo habilitar Windows Update:\n"
+"{e}"
+msgstr ""
+"Could not enable Windows Update:\n"
+"{e}"
+
+#: src/gui/actions.rs:298
+msgid "Windows Update Agent, origen {}"
+msgstr "Windows Update Agent, source {}"
+
+#: src/gui/actions.rs:301
+msgid "predeterminado"
+msgstr "default"
+
+#: src/gui/actions.rs:333
+msgid "Hay una operación en curso; vuelve a intentarlo cuando termine."
+msgstr "An operation is in progress; try again when it finishes."
+
+#: src/gui/actions.rs:354
+#: src/gui/actions.rs:406
+#: src/gui/actions.rs:456
+msgid "Marca al menos una actualización."
+msgstr "Check at least one update."
+
+#: src/gui/actions.rs:361
+msgid ""
+"Las actualizaciones seleccionadas están en la lista negra.\n"
+"Quítalas de la lista negra para poder descargarlas."
+msgstr ""
+"The selected updates are on the blacklist.\n"
+"Remove them from the blacklist to download them."
+
+#: src/gui/actions.rs:369
+msgid ""
+"¿Descargar {}?\n"
+"\n"
+"{}"
+msgstr ""
+"Download {}?\n"
+"\n"
+"{}"
+
+#: src/gui/actions.rs:375
+#: src/gui/actions.rs:427
+msgid ""
+"\n"
+"\n"
+"Se omiten las que están en la lista negra: {}."
+msgstr ""
+"\n"
+"\n"
+"Those on the blacklist will be skipped: {}."
+
+#: src/gui/actions.rs:382
+msgid ""
+"\n"
+"\n"
+"Modo manual: se descargarán las URL por HTTP en %ProgramData%\\ferreupd\\Updates, una carpeta que solo pueden cambiar los administradores."
+msgstr ""
+"\n"
+"\n"
+"Manual mode: the URLs will be downloaded over HTTP to %ProgramData%\\ferreupd\\Updates, a folder only administrators can change."
+
+#: src/gui/actions.rs:385
+msgid ""
+"\n"
+"\n"
+"Modo manual: se descargarán las URL por HTTP en %LOCALAPPDATA%\\ferreupd\\Updates (no requiere administrador). Para instalar, la ventana de administrador las vuelve a descargar en una carpeta protegida."
+msgstr ""
+"\n"
+"\n"
+"Manual mode: the URLs will be downloaded over HTTP to %LOCALAPPDATA%\\ferreupd\\Updates (no administrator rights needed). To install, the administrator window downloads them again into a protected folder."
+
+#: src/gui/actions.rs:388
+msgid ""
+"\n"
+"\n"
+"Se descargan en segundo plano sin instalar nada."
+msgstr ""
+"\n"
+"\n"
+"They are downloaded in the background without installing anything."
+
+#: src/gui/actions.rs:391
+msgid "Descargar actualizaciones"
+msgstr "Download updates"
+
+#: src/gui/actions.rs:413
+msgid ""
+"Las actualizaciones seleccionadas están en la lista negra.\n"
+"Quítalas de la lista negra para poder instalarlas."
+msgstr ""
+"The selected updates are on the blacklist.\n"
+"Remove them from the blacklist to install them."
+
+#: src/gui/actions.rs:421
+msgid ""
+"¿Instalar {}?\n"
+"\n"
+"{}"
+msgstr ""
+"Install {}?\n"
+"\n"
+"{}"
+
+#: src/gui/actions.rs:434
+msgid ""
+"\n"
+"\n"
+"Modo manual: se descargará lo que falte por HTTP en una carpeta que solo pueden cambiar los administradores y se ejecutará wusa/msiexec/DISM. Windows puede pedir reiniciar al terminar."
+msgstr ""
+"\n"
+"\n"
+"Manual mode: anything missing will be downloaded over HTTP into a folder only administrators can change, and wusa/msiexec/DISM will be run. Windows may ask to restart when finished."
+
+#: src/gui/actions.rs:437
+msgid ""
+"\n"
+"\n"
+"Se descargará lo que falte y puede tardar varios minutos. Windows puede pedir reiniciar al terminar. No apagues el equipo."
+msgstr ""
+"\n"
+"\n"
+"Anything missing will be downloaded and this may take several minutes. Windows may ask to restart when finished. Do not turn off the computer."
+
+#: src/gui/actions.rs:441
+msgid "Instalar actualizaciones"
+msgstr "Install updates"
+
+#: src/gui/actions.rs:459
+msgid ""
+"¿Desinstalar {}?\n"
+"\n"
+"{}\n"
+"\n"
+"Se revertirán en el equipo y puede requerir reinicio."
+msgstr ""
+"Uninstall {}?\n"
+"\n"
+"{}\n"
+"\n"
+"They will be rolled back on this computer and a restart may be required."
+
+#: src/gui/actions.rs:465
+msgid "Desinstalar actualizaciones"
+msgstr "Uninstall updates"
+
+#: src/gui/actions.rs:489
+#: src/gui/mod.rs:2308
+#: src/gui/nav.rs:54
+msgid "Ocultar"
+msgstr "Hide"
+
+#: src/gui/actions.rs:491
+msgctxt "unhide"
+msgid "Mostrar"
+msgstr "Unhide"
+
+#: src/gui/actions.rs:508
+msgid "Escribe un número de KB válido (por ejemplo 5143579)."
+msgstr "Enter a valid KB number (for example 5143579)."
+
+#: src/gui/actions.rs:523
+msgid "Añadido {k} a la lista negra"
+msgstr "Added {k} to the blacklist"
+
+#: src/gui/actions.rs:525
+#: src/gui/actions.rs:558
+msgid "No se pudo guardar config.ini: {e}"
+msgstr "Could not save config.ini: {e}"
+
+#: src/gui/actions.rs:528
+msgid "{k} ya estaba en la lista negra"
+msgstr "{k} was already on the blacklist"
+
+#: src/gui/actions.rs:544
+msgid "Selecciona una KB de la lista."
+msgstr "Select a KB in the list."
+
+#: src/gui/actions.rs:556
+msgid "Quitado {kb} de la lista negra"
+msgstr "Removed {kb} from the blacklist"
+
+#: src/gui/events.rs:350
+msgid ""
+"No hay KB en la lista negra.\n"
+"Añade una KB arriba (por ejemplo 5143579)."
+msgstr ""
+"There are no KBs on the blacklist.\n"
+"Add a KB above (for example 5143579)."
+
+#: src/gui/events.rs:386
+msgid "«{}»"
+msgstr "“{}”"
+
+#: src/gui/events.rs:389
+msgid "Mostrando {shown} de {total} actualizaciones (filtro: {})"
+msgstr "Showing {shown} of {total} updates (filter: {})"
+
+#: src/gui/events.rs:394
+msgid "{total} actualizaciones."
+msgstr "{total} updates."
+
+#: src/gui/events.rs:697
+msgid " · exclusiva"
+msgstr " · exclusive"
+
+#: src/gui/events.rs:700
+#: src/gui/mod.rs:1390
+#: src/gui/mod.rs:1543
+msgid " · requiere reinicio"
+msgstr " · restart required"
+
+#: src/gui/events.rs:703
+msgid " · no desinstalable"
+msgstr " · cannot be uninstalled"
+
+#: src/gui/events.rs:709
+msgid "… y {} más"
+msgstr "… and {} more"
+
+#: src/gui/lists.rs:31
+#: src/gui/lists.rs:46
+#: src/gui/tray.rs:264
+msgid "Actualización"
+msgstr "Update"
+
+#: src/gui/lists.rs:32
+#: src/gui/tray.rs:265
+msgid "Categoría"
+msgstr "Category"
+
+#: src/gui/lists.rs:34
+#: src/gui/lists.rs:43
+#: src/gui/tray.rs:267
+msgid "Fecha"
+msgstr "Date"
+
+#: src/gui/lists.rs:35
+msgid "Tamaño máx."
+msgstr "Max. size"
+
+#: src/gui/lists.rs:36
+#: src/gui/tray.rs:269
+msgid "Estado"
+msgstr "Status"
+
+#: src/gui/lists.rs:44
+msgid "Operación"
+msgstr "Operation"
+
+#: src/gui/lists.rs:45
+msgid "Resultado"
+msgstr "Result"
+
+#: src/gui/lists.rs:47
+msgid "Cliente"
+msgstr "Client"
+
+#: src/gui/lists.rs:110
+msgid "Instalada"
+msgstr "Installed"
+
+#: src/gui/lists.rs:111
+msgid "Oculta"
+msgstr "Hidden"
+
+#: src/gui/lists.rs:112
+msgid "En lista negra"
+msgstr "Blacklisted"
+
+#: src/gui/lists.rs:114
+msgid "Descargada"
+msgstr "Downloaded"
+
+#: src/gui/lists.rs:115
+msgid "Pendiente"
+msgstr "Pending"
+
+#: src/gui/lists.rs:289
+msgid "Ninguna actualización coincide con el filtro."
+msgstr "No updates match the filter."
+
+#: src/gui/mod.rs:317
+#: src/gui/tray.rs:74
+msgid "Actualizaciones pendientes"
+msgstr "Pending updates"
+
+#: src/gui/mod.rs:318
+msgid "Actualizaciones que Windows Update ofrece y todavía no están instaladas."
+msgstr "Updates offered by Windows Update that are not installed yet."
+
+#: src/gui/mod.rs:321
+msgid "Actualizaciones instaladas"
+msgstr "Installed updates"
+
+#: src/gui/mod.rs:322
+msgid "Actualizaciones presentes en el equipo; marca las que quieras desinstalar."
+msgstr "Updates present on this PC; check the ones you want to uninstall."
+
+#: src/gui/mod.rs:325
+msgid "Actualizaciones ocultas"
+msgstr "Hidden updates"
+
+#: src/gui/mod.rs:326
+msgid "Actualizaciones ocultas; márcalas para volver a mostrarlas."
+msgstr "Hidden updates; check them to show them again."
+
+#: src/gui/mod.rs:329
+msgid "Historial de actualizaciones"
+msgstr "Update history"
+
+#: src/gui/mod.rs:330
+msgid "Operaciones registradas por Windows Update (instalaciones y desinstalaciones)."
+msgstr "Operations recorded by Windows Update (installs and uninstalls)."
+
+#: src/gui/mod.rs:335
+msgid "Diagnóstico de CBS.log"
+msgstr "CBS.log diagnosis"
+
+#: src/gui/mod.rs:336
+msgid "Analiza C:\\Windows\\Logs\\CBS\\CBS.log y explica por qué falla una actualización."
+msgstr "Analyzes C:\\Windows\\Logs\\CBS\\CBS.log and explains why an update fails."
+
+#: src/gui/mod.rs:341
+#: src/gui/mod.rs:2278
+#: src/gui/paint.rs:1478
+msgid "Lista negra"
+msgstr "Blacklist"
+
+#: src/gui/mod.rs:342
+msgid "Las KB de esta lista se omiten al descargar o instalar y salen marcadas en la lista."
+msgstr "KBs on this list are skipped when downloading or installing and are flagged in the list."
+
+#: src/gui/mod.rs:347
+#: src/gui/mod.rs:2279
+#: src/gui/paint.rs:1479
+msgid "Opciones"
+msgstr "Options"
+
+#: src/gui/mod.rs:348
+msgid "Equivalen a la pestaña Options y Auto Update de WuMgr: búsqueda, inicio y actualización automática."
+msgstr "Same as the Options and Auto Update tabs in WuMgr: search, startup and automatic updates."
+
+#: src/gui/mod.rs:353
+#: src/gui/mod.rs:2280
+#: src/gui/paint.rs:1480
+msgid "Herramientas"
+msgstr "Tools"
+
+#: src/gui/mod.rs:354
+msgid "Servicio Windows Update, utilidades de la carpeta Tools, enlaces y registro de actividad."
+msgstr "Windows Update service, utilities from the Tools folder, links and activity log."
+
+#: src/gui/mod.rs:912
+msgid "Todos los tipos"
+msgstr "All types"
+
+#: src/gui/mod.rs:913
+msgid "Seguridad y críticas"
+msgstr "Security and critical"
+
+#: src/gui/mod.rs:914
+msgid "Controladores"
+msgstr "Drivers"
+
+#: src/gui/mod.rs:916
+msgid "Defender y definiciones"
+msgstr "Defender and definitions"
+
+#: src/gui/mod.rs:1033
+msgid "No hay actualizaciones pendientes."
+msgstr "No pending updates."
+
+#: src/gui/mod.rs:1034
+msgid "No hay actualizaciones instaladas."
+msgstr "No installed updates."
+
+#: src/gui/mod.rs:1035
+msgid "No hay actualizaciones ocultas."
+msgstr "No hidden updates."
+
+#: src/gui/mod.rs:1045
+#: src/gui/options.rs:519
+msgid "actualización"
+msgstr "update"
+
+#: src/gui/mod.rs:1045
+#: src/gui/options.rs:519
+msgid "actualizaciones"
+msgstr "updates"
+
+#: src/gui/mod.rs:1203
+msgid "el Explorador no responde"
+msgstr "Explorer is not responding"
+
+#: src/gui/mod.rs:1401
+msgid "   Pista: {}\n"
+msgstr "   Hint: {}\n"
+
+#: src/gui/mod.rs:1406
+msgid ""
+"\n"
+"Resultado de la llamada: {} (0x{:08X})\n"
+msgstr ""
+"\n"
+"Call result: {} (0x{:08X})\n"
+
+#: src/gui/mod.rs:1412
+msgid ""
+"\n"
+"Resultado de la llamada: {}\n"
+msgstr ""
+"\n"
+"Call result: {}\n"
+
+#: src/gui/mod.rs:1417
+msgid "Pista: {}\n"
+msgstr "Hint: {}\n"
+
+#: src/gui/mod.rs:1421
+msgid ""
+"\n"
+"Windows pide reiniciar para completar la operación.\n"
+msgstr ""
+"\n"
+"Windows needs a restart to complete the operation.\n"
+
+#: src/gui/mod.rs:1504
+#: src/info.rs:94
+msgid "sí"
+msgstr "yes"
+
+#: src/gui/mod.rs:1505
+msgid ""
+"ferreupd {} — diagnóstico de «{label}»\n"
+"Fecha: {}\n"
+"Windows: {}\n"
+"Modo: {}\n"
+"Administrador: {} · Reinicio pendiente: {}\n"
+msgstr ""
+"ferreupd {} — diagnostics for “{label}”\n"
+"Date: {}\n"
+"Windows: {}\n"
+"Mode: {}\n"
+"Administrator: {} · Restart pending: {}\n"
+
+#: src/gui/mod.rs:1522
+msgid ""
+"\n"
+"Resultado global: {}"
+msgstr ""
+"\n"
+"Overall result: {}"
+
+#: src/gui/mod.rs:1528
+msgid "Windows pide reiniciar.\n"
+msgstr "Windows needs a restart.\n"
+
+#: src/gui/mod.rs:1530
+msgid ""
+"\n"
+"Actualizaciones ({}):\n"
+msgstr ""
+"\n"
+"Updates ({}):\n"
+
+#: src/gui/mod.rs:1541
+msgid "   Resultado: {}"
+msgstr "   Result: {}"
+
+#: src/gui/mod.rs:1547
+msgid "   Código: {}\n"
+msgstr "   Code: {}\n"
+
+#: src/gui/mod.rs:1550
+msgid "   Detalle: {}\n"
+msgstr "   Detail: {}\n"
+
+#: src/gui/mod.rs:1554
+msgid ""
+"\n"
+"Actualizaciones pedidas ({}):\n"
+msgstr ""
+"\n"
+"Requested updates ({}):\n"
+
+#: src/gui/mod.rs:1560
+msgid ""
+"\n"
+"Registro de actividad (últimas líneas):\n"
+msgstr ""
+"\n"
+"Activity log (last lines):\n"
+
+#: src/gui/mod.rs:1579
+msgid "… y {} línea(s) más (en «Ver detalles técnicos»)"
+msgstr "… and {} more line(s) (in “Show technical details”)"
+
+#: src/gui/mod.rs:1711
+msgid "Ver detalles técnicos"
+msgstr "Show technical details"
+
+#: src/gui/mod.rs:1712
+msgid "Ocultar detalles técnicos"
+msgstr "Hide technical details"
+
+#: src/gui/mod.rs:1713
+msgid "«Copiar diagnóstico» copia todos los detalles para pedir ayuda."
+msgstr "“Copy diagnostics” copies all the details so you can ask for help."
+
+#: src/gui/mod.rs:1717
+msgid "Reintentar la que falló"
+msgstr "Retry the failed one"
+
+#: src/gui/mod.rs:1719
+msgid "Reintentar las {retry_count} que fallaron"
+msgstr "Retry the {retry_count} that failed"
+
+#: src/gui/mod.rs:1722
+msgid "Copiar diagnóstico"
+msgstr "Copy diagnostics"
+
+#: src/gui/mod.rs:1736
+msgid "✔ Diagnóstico copiado al portapapeles."
+msgstr "✔ Diagnostics copied to the clipboard."
+
+#: src/gui/mod.rs:1737
+msgid "No se pudo copiar al portapapeles."
+msgstr "Could not copy to the clipboard."
+
+#: src/gui/mod.rs:1787
+msgid "Registro : {}\n"
+msgstr "Log      : {}\n"
+
+#: src/gui/mod.rs:1788
+msgid ""
+"Leídos   : {} MB del registro\n"
+"\n"
+msgstr ""
+"Read     : {} MB of the log\n"
+"\n"
+
+#: src/gui/mod.rs:1793
+msgid "Última fase iniciada   : {}\n"
+msgstr "Last phase started     : {}\n"
+
+#: src/gui/mod.rs:1800
+msgid "Última fase completada : {}{}\n"
+msgstr "Last phase completed   : {}{}\n"
+
+#: src/gui/mod.rs:1812
+msgid "Componentes no encontrados : {} (top: {})\n"
+msgstr "Components not found       : {} (top: {})\n"
+
+#: src/gui/mod.rs:1822
+msgid "Idiomas afectados          : {}\n"
+msgstr "Affected languages         : {}\n"
+
+#: src/gui/mod.rs:1830
+msgid "Manifiestos marcados       : {} ({})\n"
+msgstr "Flagged manifests          : {} ({})\n"
+
+#: src/gui/mod.rs:1837
+msgid "Fallos de resolución       : {}\n"
+msgstr "Resolution failures        : {}\n"
+
+#: src/gui/mod.rs:1840
+msgid "Reparación automática      : {}\n"
+msgstr "Automatic repair           : {}\n"
+
+#: src/gui/mod.rs:1843
+msgid "Detalle reparación         : {x}\n"
+msgstr "Repair detail              : {x}\n"
+
+#: src/gui/mod.rs:1846
+msgid "Corrupción detectada       : {x}\n"
+msgstr "Corruption detected        : {x}\n"
+
+#: src/gui/mod.rs:1849
+msgid "Reparado                   : {x}\n"
+msgstr "Repaired                   : {x}\n"
+
+#: src/gui/mod.rs:1858
+msgid ""
+"\n"
+"VEREDICTO\n"
+"─────────\n"
+msgstr ""
+"\n"
+"VERDICT\n"
+"───────\n"
+
+#: src/gui/mod.rs:1865
+msgid "Código 0x{code:08X}: {}\n"
+msgstr "Code 0x{code:08X}: {}\n"
+
+#: src/gui/mod.rs:1867
+msgid "Pista: {h}\n"
+msgstr "Hint: {h}\n"
+
+#: src/gui/mod.rs:2110
+#: src/gui/nav.rs:193
+msgid "Cargando historial…"
+msgstr "Loading history…"
+
+#: src/gui/mod.rs:2116
+msgid "Listo."
+msgstr "Ready."
+
+#: src/gui/mod.rs:2273
+#: src/gui/paint.rs:1473
+msgid "Pendientes"
+msgstr "Pending"
+
+#: src/gui/mod.rs:2274
+#: src/gui/paint.rs:1474
+msgid "Instaladas"
+msgstr "Installed"
+
+#: src/gui/mod.rs:2275
+#: src/gui/paint.rs:1475
+msgid "Ocultas"
+msgstr "Hidden"
+
+#: src/gui/mod.rs:2276
+#: src/gui/paint.rs:1476
+msgid "Historial"
+msgstr "History"
+
+#: src/gui/mod.rs:2277
+#: src/gui/paint.rs:1477
+msgid "Diagnóstico CBS"
+msgstr "CBS diagnosis"
+
+#: src/gui/mod.rs:2297
+#: src/gui/tray.rs:126
+msgid "Buscar ahora"
+msgstr "Check now"
+
+#: src/gui/mod.rs:2306
+#: src/gui/nav.rs:55
+#: src/gui/tray.rs:125
+msgid "Mostrar"
+msgstr "Show"
+
+#: src/gui/mod.rs:2311
+msgid "Enlaces"
+msgstr "Links"
+
+#: src/gui/mod.rs:2312
+msgid "Cancelar"
+msgstr "Cancel"
+
+#: src/gui/mod.rs:2313
+msgid "Seleccionar todo"
+msgstr "Select all"
+
+#: src/gui/mod.rs:2318
+msgid "Actualizar historial"
+msgstr "Refresh history"
+
+#: src/gui/mod.rs:2323
+msgid "Analizar CBS.log"
+msgstr "Analyze CBS.log"
+
+#: src/gui/mod.rs:2326
+msgid "Registro completo"
+msgstr "Full log"
+
+#: src/gui/mod.rs:2336
+msgid "Añadir KB"
+msgstr "Add KB"
+
+#: src/gui/mod.rs:2339
+msgid "Quitar seleccionada"
+msgstr "Remove selected"
+
+#: src/gui/mod.rs:2388
+msgid "Modo offline (usar wsusscn2.cab)"
+msgstr "Offline mode (use wsusscn2.cab)"
+
+#: src/gui/mod.rs:2395
+msgid "Descargar wsusscn2.cab al buscar offline"
+msgstr "Download wsusscn2.cab when checking offline"
+
+#: src/gui/mod.rs:2402
+msgid "Descargar wsusscn2.cab ahora"
+msgstr "Download wsusscn2.cab now"
+
+#: src/gui/mod.rs:2410
+msgid "Descarga/instalación manual (sin WUA)"
+msgstr "Manual download/install (without WUA)"
+
+#: src/gui/mod.rs:2417
+msgid "Incluir actualizaciones reemplazadas (superseded)"
+msgstr "Include superseded updates"
+
+#: src/gui/mod.rs:2424
+#: src/gui/options.rs:255
+msgid "Registrar Microsoft Update"
+msgstr "Register Microsoft Update"
+
+#: src/gui/mod.rs:2431
+msgid "Incluir controladores en Windows Update"
+msgstr "Include drivers in Windows Update"
+
+#: src/gui/mod.rs:2438
+msgid "Desactivar actualización automática de Store"
+msgstr "Turn off Microsoft Store automatic updates"
+
+#: src/gui/mod.rs:2445
+msgid "Ocultar página de Windows Update en Configuración"
+msgstr "Hide the Windows Update page in Settings"
+
+#: src/gui/mod.rs:2452
+msgid "Ejecutar en segundo plano (inicio con Windows)"
+msgstr "Run in the background (start with Windows)"
+
+#: src/gui/mod.rs:2460
+msgid "Automático (idioma de Windows)"
+msgstr "Automatic (Windows language)"
+
+#: src/gui/mod.rs:2466
+msgid "Automático (como Windows)"
+msgstr "Automatic (same as Windows)"
+
+#: src/gui/mod.rs:2466
+msgid "Claro"
+msgstr "Light"
+
+#: src/gui/mod.rs:2466
+msgid "Oscuro"
+msgstr "Dark"
+
+#: src/gui/mod.rs:2471
+msgid "Ejecutarse siempre como administrador (sin UAC)"
+msgstr "Always run as administrator (no UAC prompt)"
+
+#: src/gui/mod.rs:2478
+msgid "Automática (predeterminada)"
+msgstr "Automatic (default)"
+
+#: src/gui/mod.rs:2485
+#: src/gui/options.rs:399
+msgid "Deshabilitar actualización automática"
+msgstr "Disable automatic updates"
+
+#: src/gui/mod.rs:2492
+msgid "Solo notificar"
+msgstr "Notify only"
+
+#: src/gui/mod.rs:2499
+msgid "Solo descargar"
+msgstr "Download only"
+
+#: src/gui/mod.rs:2506
+msgid "Instalación programada"
+msgstr "Scheduled install"
+
+#: src/gui/mod.rs:2539
+msgid "Desactivar facilitadores de actualización (UsoSvc/WaaSMedicSvc)"
+msgstr "Turn off update facilitators (UsoSvc/WaaSMedicSvc)"
+
+#: src/gui/mod.rs:2546
+#: src/gui/options.rs:352
+msgid "Bloquear acceso a servidores de Windows Update"
+msgstr "Block access to Windows Update servers"
+
+#: src/gui/mod.rs:2553
+msgid "Agrupar actualizaciones por categoría"
+msgstr "Group updates by category"
+
+#: src/gui/mod.rs:2560
+msgid "Sin búsqueda automática"
+msgstr "No automatic check"
+
+#: src/gui/mod.rs:2561
+msgid "Buscar cada día"
+msgstr "Check every day"
+
+#: src/gui/mod.rs:2562
+msgid "Buscar cada semana"
+msgstr "Check every week"
+
+#: src/gui/mod.rs:2563
+msgid "Buscar cada mes"
+msgstr "Check every month"
+
+#: src/gui/mod.rs:2568
+msgid "Diario"
+msgstr "Every day"
+
+#: src/gui/mod.rs:2569
+msgid "Domingo"
+msgstr "Sunday"
+
+#: src/gui/mod.rs:2570
+msgid "Lunes"
+msgstr "Monday"
+
+#: src/gui/mod.rs:2571
+msgid "Martes"
+msgstr "Tuesday"
+
+#: src/gui/mod.rs:2572
+msgid "Miércoles"
+msgstr "Wednesday"
+
+#: src/gui/mod.rs:2573
+msgid "Jueves"
+msgstr "Thursday"
+
+#: src/gui/mod.rs:2574
+msgid "Viernes"
+msgstr "Friday"
+
+#: src/gui/mod.rs:2575
+msgid "Sábado"
+msgstr "Saturday"
+
+#: src/gui/mod.rs:2586
+#: src/gui/options.rs:705
+msgid "Iniciar servicio Windows Update"
+msgstr "Start Windows Update service"
+
+#: src/gui/mod.rs:2593
+msgid "Actualizar herramientas"
+msgstr "Refresh tools"
+
+#: src/gui/mod.rs:2598
+msgid "Acerca de"
+msgstr "About"
+
+#: src/gui/mod.rs:2601
+msgid "Proyecto (GitHub)"
+msgstr "Project (GitHub)"
+
+#: src/gui/mod.rs:2607
+msgid "Apoyar a WuMgr"
+msgstr "Support WuMgr"
+
+#: src/gui/mod.rs:2625
+msgid "Filtrar por título o KB…"
+msgstr "Filter by title or KB…"
+
+#: src/gui/mod.rs:2632
+msgid "p. ej. 5143579"
+msgstr "e.g. 5143579"
+
+#: src/gui/mod.rs:2635
+msgid ""
+"Pulsa «Analizar CBS.log» para revisar C:\\Windows\\Logs\\CBS\\CBS.log y explicar por qué falla una actualización.\n"
+"\n"
+"• Sin marcar «Registro completo» se analizan los últimos 16 MB (rápido).\n"
+"• Marcado, se lee el registro entero (puede tardar).\n"
+"• El informe incluye componentes no encontrados, manifiestos corruptos, veredicto y pasos recomendados."
+msgstr ""
+"Click “Analyze CBS.log” to check C:\\Windows\\Logs\\CBS\\CBS.log and explain why an update fails.\n"
+"\n"
+"• With “Full log” unchecked, the last 16 MB are analyzed (fast).\n"
+"• When checked, the whole log is read (may take a while).\n"
+"• The report includes missing components, corrupt manifests, a verdict and recommended steps."
+
+#: src/gui/nav.rs:167
+msgid "Buscando actualizaciones (offline)…"
+msgstr "Checking for updates (offline)…"
+
+#: src/gui/nav.rs:169
+msgid "Buscando actualizaciones en Windows Update…"
+msgstr "Checking for updates on Windows Update…"
+
+#: src/gui/nav.rs:175
+msgid "Buscando actualizaciones en modo offline…"
+msgstr "Checking for updates in offline mode…"
+
+#: src/gui/nav.rs:177
+msgid "Buscando actualizaciones…"
+msgstr "Checking for updates…"
+
+#: src/gui/nav.rs:183
+msgid "El agente de Windows Update no está disponible."
+msgstr "The Windows Update agent is not available."
+
+#: src/gui/nav.rs:195
+msgid "Leyendo el historial de Windows Update…"
+msgstr "Reading the Windows Update history…"
+
+#: src/gui/nav.rs:226
+msgid ""
+"Analizando {} …\n"
+"\n"
+"({})"
+msgstr ""
+"Analyzing {} …\n"
+"\n"
+"({})"
+
+#: src/gui/nav.rs:230
+msgid "registro completo; puede tardar"
+msgstr "full log; this may take a while"
+
+#: src/gui/nav.rs:232
+msgid "últimos 16 MB"
+msgstr "last 16 MB"
+
+#: src/gui/nav.rs:236
+msgid "Analizando CBS.log…"
+msgstr "Analyzing CBS.log…"
+
+#: src/gui/nav.rs:241
+msgid "No se pudo leer {}: {e}"
+msgstr "Could not read {}: {e}"
+
+#: src/gui/nav.rs:287
+msgid "Descargando actualizaciones"
+msgstr "Downloading updates"
+
+#: src/gui/nav.rs:288
+msgid "Instalando actualizaciones (puede tardar varios minutos)"
+msgstr "Installing updates (this may take several minutes)"
+
+#: src/gui/nav.rs:289
+msgid "Desinstalando actualizaciones"
+msgstr "Uninstalling updates"
+
+#: src/gui/nav.rs:290
+msgid "Descargando actualizaciones (modo manual)"
+msgstr "Downloading updates (manual mode)"
+
+#: src/gui/nav.rs:291
+msgid "Instalando actualizaciones (modo manual)"
+msgstr "Installing updates (manual mode)"
+
+#: src/gui/nav.rs:292
+msgid "Desinstalando actualizaciones (wusa)"
+msgstr "Uninstalling updates (wusa)"
+
+#: src/gui/nav.rs:306
+#: src/gui/nav.rs:327
+#: src/gui/options.rs:483
+msgid "No se pudo enviar la orden al agente."
+msgstr "Could not send the command to the agent."
+
+#: src/gui/nav.rs:319
+msgid "Ocultando actualizaciones"
+msgstr "Hiding updates"
+
+#: src/gui/nav.rs:321
+msgid "Mostrando actualizaciones"
+msgstr "Unhiding updates"
+
+#: src/gui/options.rs:179
+msgid "wsusscn2.cab: no descargado"
+msgstr "wsusscn2.cab: not downloaded"
+
+#: src/gui/options.rs:215
+msgid ""
+"No se pudo cambiar el autoarranque:\n"
+"{e}"
+msgstr ""
+"Could not change the startup setting:\n"
+"{e}"
+
+#: src/gui/options.rs:239
+msgid "Opción {key} = {}"
+msgstr "Option {key} = {}"
+
+#: src/gui/options.rs:257
+msgid "Quitar Microsoft Update"
+msgstr "Remove Microsoft Update"
+
+#: src/gui/options.rs:265
+msgid "Cambiar la inclusión de controladores"
+msgstr "Change whether drivers are included"
+
+#: src/gui/options.rs:272
+msgid "Cambiar la actualización automática de Store"
+msgstr "Change Microsoft Store automatic updates"
+
+#: src/gui/options.rs:284
+msgid "Cambiar la visibilidad de la página de Windows Update"
+msgstr "Change the visibility of the Windows Update page"
+
+#: src/gui/options.rs:292
+msgid "Crear la tarea programada sin UAC"
+msgstr "Create the no-UAC scheduled task"
+
+#: src/gui/options.rs:294
+msgid "Eliminar la tarea programada sin UAC"
+msgstr "Remove the no-UAC scheduled task"
+
+#: src/gui/options.rs:303
+msgid "Desactivar los facilitadores de actualización"
+msgstr "Turn off the update facilitators"
+
+#: src/gui/options.rs:308
+msgid "Reactivar los facilitadores de actualización"
+msgstr "Turn the update facilitators back on"
+
+#: src/gui/options.rs:323
+msgid ""
+"En Windows Pro, «Deshabilitar actualización automática» solo es efectivo si también se desactivan los facilitadores de actualización.\n"
+"\n"
+"Sí = desactivar los facilitadores\n"
+"No = volver a «Automática (predeterminada)»\n"
+"Cancelar = mantener el bloqueo"
+msgstr ""
+"On Windows Pro, “Disable automatic updates” only works if the update facilitators are turned off too.\n"
+"\n"
+"Yes = turn off the facilitators\n"
+"No = go back to “Automatic (default)”\n"
+"Cancel = keep the block"
+
+#: src/gui/options.rs:332
+msgid "Bloquear servidores de Windows Update"
+msgstr "Block Windows Update servers"
+
+#: src/gui/options.rs:342
+msgid "Volver a Auto Update automático"
+msgstr "Go back to automatic Auto Update"
+
+#: src/gui/options.rs:385
+msgid "Auto Update: automática"
+msgstr "Auto Update: automatic"
+
+#: src/gui/options.rs:406
+msgid "Auto Update: solo notificar"
+msgstr "Auto Update: notify only"
+
+#: src/gui/options.rs:413
+msgid "Auto Update: solo descargar"
+msgstr "Auto Update: download only"
+
+#: src/gui/options.rs:420
+msgid "Auto Update: instalación programada"
+msgstr "Auto Update: scheduled install"
+
+#: src/gui/options.rs:436
+msgid "Programar la instalación automática"
+msgstr "Schedule the automatic install"
+
+#: src/gui/options.rs:450
+msgid "Búsqueda automática: {idx}"
+msgstr "Automatic check: {idx}"
+
+#: src/gui/options.rs:467
+msgid "Origen en línea: {name}"
+msgstr "Online source: {name}"
+
+#: src/gui/options.rs:478
+msgid "Descargando wsusscn2.cab"
+msgstr "Downloading wsusscn2.cab"
+
+#: src/gui/options.rs:480
+msgid "Descargando wsusscn2.cab (catálogo offline)…"
+msgstr "Downloading wsusscn2.cab (offline catalog)…"
+
+#: src/gui/options.rs:507
+msgid "  (sin enlaces de descarga)"
+msgstr "  (no download links)"
+
+#: src/gui/options.rs:520
+msgid "Enlaces copiados al portapapeles ({}, {} con URL)"
+msgstr "Links copied to the clipboard ({}, {} with a URL)"
+
+#: src/gui/options.rs:525
+msgid "Enlaces copiados al portapapeles ({})"
+msgstr "Links copied to the clipboard ({})"
+
+#: src/gui/options.rs:529
+msgid "No se pudo acceder al portapapeles."
+msgstr "Could not access the clipboard."
+
+#: src/gui/options.rs:573
+msgid "{} fila(s) copiadas al portapapeles"
+msgstr "{} row(s) copied to the clipboard"
+
+#: src/gui/options.rs:583
+msgid "Cancelando…"
+msgstr "Cancelling…"
+
+#: src/gui/options.rs:589
+msgid "Espera a que termine la operación en curso para cambiar las opciones."
+msgstr "Wait for the current operation to finish before changing the options."
+
+#: src/gui/options.rs:602
+msgid "Detener el servicio Windows Update"
+msgstr "Stop the Windows Update service"
+
+#: src/gui/options.rs:607
+msgid "Iniciar el servicio Windows Update"
+msgstr "Start the Windows Update service"
+
+#: src/gui/options.rs:616
+msgid ""
+"ferreupd {}\n"
+"\n"
+"Port a Rust de WuMgr (© DavidXanatos 2018-2020), usando la API COM de Windows Update (WUA).\n"
+"\n"
+"Licencia: GPL-3.0, sin ninguna garantía.\n"
+"Interfaz Win32 nativa, sin dependencias externas.\n"
+"\n"
+"Capacidades: búsqueda en línea/offline (wsusscn2.cab), Microsoft Update, drivers, superseded, descarga/instalación manual (wusa/msiexec/DISM), Auto Update (notificar/descargar/programar/deshabilitar), facilitadores, bloqueo de servidores WU, lista negra, ocultar/mostrar, historial, diagnóstico CBS, bandeja del sistema, búsqueda automática, línea de comandos."
+msgstr ""
+"ferreupd {}\n"
+"\n"
+"Rust port of WuMgr (© DavidXanatos 2018-2020), using the Windows Update COM API (WUA).\n"
+"\n"
+"License: GPL-3.0, with no warranty.\n"
+"Native Win32 interface, no external dependencies.\n"
+"\n"
+"Features: online/offline search (wsusscn2.cab), Microsoft Update, drivers, superseded updates, manual download/install (wusa/msiexec/DISM), Auto Update (notify/download/schedule/disable), facilitators, WU server blocking, blacklist, hide/unhide, history, CBS diagnosis, system tray, automatic checks, command line."
+
+#: src/gui/options.rs:623
+msgid "Acerca de ferreupd"
+msgstr "About ferreupd"
+
+#: src/gui/options.rs:689
+msgid "En ejecución"
+msgstr "Running"
+
+#: src/gui/options.rs:690
+msgid "Detenido"
+msgstr "Stopped"
+
+#: src/gui/options.rs:691
+msgid "Desconocido"
+msgstr "Unknown"
+
+#: src/gui/options.rs:694
+msgid "Automático"
+msgstr "Automatic"
+
+#: src/gui/options.rs:696
+msgid "Deshabilitado"
+msgstr "Disabled"
+
+#: src/gui/options.rs:703
+msgid "Detener servicio Windows Update"
+msgstr "Stop Windows Update service"
+
+#: src/gui/options.rs:712
+msgid "Servicio Windows Update (wuauserv): {svc} · inicio {start} · carpeta de herramientas: {}"
+msgstr "Windows Update service (wuauserv): {svc} · startup {start} · tools folder: {}"
+
+#: src/gui/options.rs:739
+msgid "«{}» está en una carpeta que pueden modificar usuarios sin permisos de administrador ({}). Por seguridad, esta ventana de administrador no la ejecuta: ábrela desde una ventana normal o mueve ferreupd a Archivos de programa."
+msgstr "“{}” is in a folder that users without administrator rights can modify ({}). For security, this administrator window does not run it: open it from a normal window or move ferreupd to Program Files."
+
+#: src/gui/options.rs:744
+#: src/gui/options.rs:764
+msgid "ferreupd — Herramientas"
+msgstr "ferreupd — Tools"
+
+#: src/gui/options.rs:757
+msgid "Herramienta ejecutada: {} ({})"
+msgstr "Tool started: {} ({})"
+
+#: src/gui/options.rs:758
+msgid "Ejecutando herramienta: {}"
+msgstr "Running tool: {}"
+
+#: src/gui/options.rs:763
+msgid ""
+"No se pudo ejecutar «{}»:\n"
+"{e}"
+msgstr ""
+"Could not run “{}”:\n"
+"{e}"
+
+#: src/gui/paint.rs:644
+msgid "Versión {} · Gestor de Windows Update · inspirado en WuMgr"
+msgstr "Version {} · Windows Update Manager · inspired by WuMgr"
+
+#: src/gui/paint.rs:668
+msgid "Reinicio pendiente"
+msgstr "Restart pending"
+
+#: src/gui/paint.rs:699
+msgid "Sin reinicio pendiente"
+msgstr "No restart pending"
+
+#: src/gui/paint.rs:739
+msgid "ACTUALIZACIONES"
+msgstr "UPDATES"
+
+#: src/gui/paint.rs:754
+msgid "HERRAMIENTAS"
+msgstr "TOOLS"
+
+#: src/gui/paint.rs:791
+msgid "Administrador"
+msgstr "Administrator"
+
+#: src/gui/paint.rs:793
+msgid "Modo estándar"
+msgstr "Standard mode"
+
+#: src/gui/paint.rs:796
+msgid "Permisos completos"
+msgstr "Full permissions"
+
+#: src/gui/paint.rs:798
+msgid "Las acciones pedirán UAC"
+msgstr "Actions will ask for UAC"
+
+#: src/gui/paint.rs:906
+msgid "Abrir página de soporte de esta actualización"
+msgstr "Open the support page for this update"
+
+#: src/gui/paint.rs:972
+msgid "BÚSQUEDA"
+msgstr "SEARCH"
+
+#: src/gui/paint.rs:973
+msgid "INICIO"
+msgstr "STARTUP"
+
+#: src/gui/paint.rs:1005
+msgid "Origen en línea:"
+msgstr "Online source:"
+
+#: src/gui/paint.rs:1086
+msgid "Tema:"
+msgstr "Theme:"
+
+#: src/gui/paint.rs:1102
+msgid "Búsqueda automática:"
+msgstr "Automatic check:"
+
+#: src/gui/paint.rs:1108
+msgid "ACTUALIZACIÓN AUTOMÁTICA DE WINDOWS"
+msgstr "WINDOWS AUTOMATIC UPDATES"
+
+#: src/gui/paint.rs:1122
+msgid "Día:"
+msgstr "Day:"
+
+#: src/gui/paint.rs:1136
+msgid "Hora:"
+msgstr "Time:"
+
+#: src/gui/paint.rs:1144
+msgid "Esta edición respeta todas las políticas de Auto Update."
+msgstr "This edition honors all Auto Update policies."
+
+#: src/gui/paint.rs:1145
+msgid "Windows Pro respeta solo en parte las políticas: «Solo notificar», «Solo descargar» e «Instalación programada» quedan deshabilitadas; «Deshabilitar» requiere desactivar antes los facilitadores."
+msgstr "Windows Pro only partly honors these policies: “Notify only”, “Download only” and “Scheduled install” are disabled; “Disable” requires turning off the update facilitators first."
+
+#: src/gui/paint.rs:1148
+msgid "Windows Home no respeta estas políticas: «Deshabilitar» se apoya en desactivar los facilitadores de actualización."
+msgstr "Windows Home does not honor these policies: “Disable” relies on turning off the update facilitators."
+
+#: src/gui/paint.rs:1152
+msgid "Edición de Windows no reconocida para estas políticas."
+msgstr "Windows edition not recognized for these policies."
+
+#: src/gui/paint.rs:1174
+msgid "¿Qué hace esta opción?"
+msgstr "What does this option do?"
+
+#: src/gui/paint.rs:1178
+msgid "Pasa el ratón por encima de cualquier opción y aquí verás, en pocas palabras, para qué sirve. Si no estás seguro, deja las opciones como están: los valores de fábrica son los recomendados."
+msgstr "Hover the mouse over any option to see here, in a few words, what it is for. If you are not sure, leave the options as they are: the default values are the recommended ones."
+
+#: src/gui/paint.rs:1184
+msgid "Busca actualizaciones sin conectarse a Windows Update, con un catálogo de Microsoft (el archivo wsusscn2.cab) descargado antes. Sirve para equipos sin Internet. Lo normal es dejarlo desactivado."
+msgstr "Looks for updates without connecting to Windows Update, using a Microsoft catalog (the wsusscn2.cab file) downloaded beforehand. Useful for computers without Internet. Normally leave it off."
+
+#: src/gui/paint.rs:1188
+msgid "Al buscar sin conexión, descarga antes la versión más reciente del catálogo de Microsoft (unos 700 MB). Si lo desactivas, se usa el catálogo que ya tengas."
+msgstr "When searching offline, first downloads the latest version of the Microsoft catalog (about 700 MB). If you turn it off, the catalog you already have is used."
+
+#: src/gui/paint.rs:1192
+msgid "Descarga ahora el catálogo de Microsoft (wsusscn2.cab, unos 700 MB) para poder buscar actualizaciones más tarde sin conexión."
+msgstr "Downloads the Microsoft catalog now (wsusscn2.cab, about 700 MB) so you can search for updates later without a connection."
+
+#: src/gui/paint.rs:1196
+msgid "Dónde se buscan las actualizaciones. «Microsoft Update» incluye Windows y también Office y otros programas de Microsoft; «Windows Update», solo Windows. Si dudas, elige Microsoft Update."
+msgstr "Where updates are searched for. “Microsoft Update” covers Windows plus Office and other Microsoft programs; “Windows Update” covers only Windows. If in doubt, choose Microsoft Update."
+
+#: src/gui/paint.rs:1200
+msgid "En lugar de pedírselo a Windows Update, ferreupd descarga los archivos de la actualización directamente de Microsoft y los instala él mismo. Úsalo solo si Windows Update falla una y otra vez."
+msgstr "Instead of asking Windows Update, ferreupd downloads the update files directly from Microsoft and installs them itself. Use it only if Windows Update keeps failing."
+
+#: src/gui/paint.rs:1204
+msgid "Muestra también actualizaciones antiguas que ya han sido sustituidas por otras más nuevas. Normalmente no hacen falta; actívalo solo si buscas una actualización antigua concreta."
+msgstr "Also shows old updates that have already been replaced by newer ones. Normally they are not needed; turn it on only if you are looking for a specific old update."
+
+#: src/gui/paint.rs:1208
+msgid "Hace que Windows reciba también actualizaciones de otros productos de Microsoft, como Office. Recomendado si usas programas de Microsoft."
+msgstr "Makes Windows also receive updates for other Microsoft products, such as Office. Recommended if you use Microsoft programs."
+
+#: src/gui/paint.rs:1212
+msgid "Decide si Windows Update instala controladores (drivers: los programas que hacen funcionar la impresora, la tarjeta gráfica, etc.). Marcado: sí. Vacío: no. Con un cuadrado relleno: lo decide Windows, que es lo normal."
+msgstr "Decides whether Windows Update installs drivers (the programs that make your printer, graphics card, etc. work). Checked: yes. Empty: no. Filled square: Windows decides, which is the usual setting."
+
+#: src/gui/paint.rs:1216
+msgid "Impide que la Microsoft Store actualice sola las aplicaciones instaladas desde ella. Podrás seguir actualizándolas a mano desde la Store."
+msgstr "Stops the Microsoft Store from updating the apps installed from it on its own. You can still update them by hand from the Store."
+
+#: src/gui/paint.rs:1220
+msgid "Esconde la página de Windows Update dentro de la Configuración de Windows, para que nadie la use por error. No detiene las actualizaciones: solo oculta la página."
+msgstr "Hides the Windows Update page in Windows Settings so nobody uses it by mistake. It does not stop updates: it only hides the page."
+
+#: src/gui/paint.rs:1224
+msgid "Agrupa la lista de actualizaciones por tipo (seguridad, controladores, etc.) para verla más ordenada. Solo cambia cómo se ve la lista."
+msgstr "Groups the update list by type (security, drivers, etc.) so it is easier to read. It only changes how the list looks."
+
+#: src/gui/paint.rs:1228
+msgid "Idioma de ferreupd. «Automático» usa el mismo idioma que Windows. Para aplicar el cambio, ferreupd se reinicia."
+msgstr "Language of ferreupd. “Automatic” uses the same language as Windows. ferreupd restarts to apply the change."
+
+#: src/gui/paint.rs:1232
+msgid "Colores de ferreupd: claro, oscuro o «Automático», que sigue el modo claro u oscuro de Windows. El cambio se ve al momento."
+msgstr "ferreupd's colours: light, dark or “Automatic”, which follows Windows' light or dark mode. The change shows at once."
+
+#: src/gui/paint.rs:1236
+msgid "Abre ferreupd al encender el equipo, como un icono junto al reloj, para avisarte cuando haya actualizaciones nuevas."
+msgstr "Opens ferreupd when the computer starts, as an icon next to the clock, to let you know when there are new updates."
+
+#: src/gui/paint.rs:1240
+msgid "Cada cuánto busca ferreupd actualizaciones por su cuenta mientras está en segundo plano (icono junto al reloj). Si encuentra alguna, te avisa; no instala nada sin ti."
+msgstr "How often ferreupd looks for updates on its own while running in the background (icon next to the clock). If it finds any, it lets you know; it does not install anything without you."
+
+#: src/gui/paint.rs:1244
+msgid "ferreupd se abre siempre con permisos de administrador, sin que Windows te pregunte cada vez. Más cómodo pero menos seguro: actívalo solo en tu propio equipo. Exige tener ferreupd instalado en Archivos de programa."
+msgstr "ferreupd always opens with administrator rights, without Windows asking you each time. More convenient but less safe: turn it on only on your own computer. Requires ferreupd to be installed in Program Files."
+
+#: src/gui/paint.rs:1248
+msgid "Windows se actualiza solo, como viene de fábrica. Es la opción recomendada para la mayoría de personas."
+msgstr "Windows updates itself, as it comes out of the box. This is the recommended option for most people."
+
+#: src/gui/paint.rs:1252
+msgid "Windows deja de buscar e instalar actualizaciones por su cuenta; tendrás que hacerlo tú con ferreupd. Cuidado: si te olvidas, el equipo se queda sin parches de seguridad."
+msgstr "Windows stops looking for and installing updates on its own; you will have to do it yourself with ferreupd. Careful: if you forget, the computer goes without security patches."
+
+#: src/gui/paint.rs:1256
+msgid "Windows te avisa cuando hay actualizaciones, pero no descarga ni instala nada hasta que tú lo decidas."
+msgstr "Windows tells you when there are updates, but does not download or install anything until you decide."
+
+#: src/gui/paint.rs:1260
+msgid "Windows descarga las actualizaciones solo, pero espera a que tú decidas cuándo instalarlas."
+msgstr "Windows downloads updates on its own, but waits for you to decide when to install them."
+
+#: src/gui/paint.rs:1264
+msgid "Windows instala las actualizaciones solo, el día y a la hora que elijas en «Día» y «Hora»."
+msgstr "Windows installs updates on its own, on the day and at the time you choose in “Day” and “Time”."
+
+#: src/gui/paint.rs:1268
+msgid "Apaga los servicios de Windows que vuelven a encender las actualizaciones automáticas aunque las hayas desactivado. Hace falta en Windows Home para que «Deshabilitar» funcione. Úsalo solo si quieres controlar tú las actualizaciones."
+msgstr "Turns off the Windows services that switch automatic updates back on even after you disabled them. Needed on Windows Home for “Disable” to work. Use it only if you want to control updates yourself."
+
+#: src/gui/paint.rs:1272
+msgid "Impide que Windows se conecte por su cuenta a los servidores de actualizaciones de Microsoft. Es una medida fuerte: úsala solo si quieres controlar tú todas las actualizaciones, y desactívala si algo deja de actualizarse."
+msgstr "Stops Windows from connecting on its own to Microsoft's update servers. This is a strong measure: use it only if you want to control all updates yourself, and turn it off if something stops updating."
+
+#: src/gui/paint.rs:1360
+msgid "El nuevo idioma se aplicará la próxima vez que abras ferreupd."
+msgstr "The new language will be applied the next time you open ferreupd."
+
+#: src/gui/paint.rs:1377
+msgid "Para cambiar el idioma hay que reiniciar ferreupd. ¿Reiniciar ahora?"
+msgstr "ferreupd needs to restart to change the language. Restart now?"
+
+#: src/gui/paint.rs:1432
+msgid "REGISTRO DE ACTIVIDAD"
+msgstr "ACTIVITY LOG"
+
+#: src/gui/results.rs:21
+#: src/gui/results.rs:22
+msgid "Análisis de CBS.log completado"
+msgstr "CBS.log analysis completed"
+
+#: src/gui/results.rs:25
+msgid ""
+"No se pudo analizar CBS.log:\n"
+"{e}"
+msgstr ""
+"Could not analyze CBS.log:\n"
+"{e}"
+
+#: src/gui/results.rs:27
+msgid "Error al analizar CBS.log"
+msgstr "Error analyzing CBS.log"
+
+#: src/gui/results.rs:41
+msgid "Sin entradas en el historial."
+msgstr "No entries in the history."
+
+#: src/gui/results.rs:46
+msgid "Historial: {}"
+msgstr "History: {}"
+
+#: src/gui/results.rs:48
+msgid "entrada"
+msgstr "entry"
+
+#: src/gui/results.rs:48
+msgid "entradas"
+msgstr "entries"
+
+#: src/gui/results.rs:53
+msgid ""
+"No se pudo leer el historial:\n"
+"{e}"
+msgstr ""
+"Could not read the history:\n"
+"{e}"
+
+#: src/gui/results.rs:55
+msgid "Error al leer el historial: {e}"
+msgstr "Error reading the history: {e}"
+
+#: src/gui/results.rs:115
+msgid "pendiente"
+msgstr "pending"
+
+#: src/gui/results.rs:115
+msgid "pendientes"
+msgstr "pending"
+
+#: src/gui/results.rs:116
+msgid "instalada"
+msgstr "installed"
+
+#: src/gui/results.rs:116
+msgid "instaladas"
+msgstr "installed"
+
+#: src/gui/results.rs:117
+msgid "oculta"
+msgstr "hidden"
+
+#: src/gui/results.rs:117
+msgid "ocultas"
+msgstr "hidden"
+
+#: src/gui/results.rs:118
+msgid "{} · {} · {} · {secs} s · actualizado {}"
+msgstr "{} · {} · {} · {secs} s · updated {}"
+
+#: src/gui/results.rs:125
+msgid "Búsqueda completada: {}, {}, {} ({secs} s)"
+msgstr "Check completed: {}, {}, {} ({secs} s)"
+
+#: src/gui/results.rs:144
+msgid "Búsqueda cancelada."
+msgstr "Check cancelled."
+
+#: src/gui/results.rs:145
+msgid "Búsqueda cancelada"
+msgstr "Check cancelled"
+
+#: src/gui/results.rs:149
+msgid "Acción «{}» cancelada"
+msgstr "Action “{}” cancelled"
+
+#: src/gui/results.rs:159
+msgid "Error de búsqueda: {e}"
+msgstr "Check error: {e}"
+
+#: src/gui/results.rs:160
+msgid "Error al buscar actualizaciones: {e}"
+msgstr "Error checking for updates: {e}"
+
+#: src/gui/results.rs:161
+msgid ""
+"No se pudo consultar Windows Update:\n"
+"{e}"
+msgstr ""
+"Could not contact Windows Update:\n"
+"{e}"
+
+#: src/gui/results.rs:168
+msgid ""
+"No se pudo completar la búsqueda necesaria para la acción «{}»:\n"
+"{e}"
+msgstr ""
+"Could not complete the check needed for the action “{}”:\n"
+"{e}"
+
+#: src/gui/results.rs:182
+msgid ""
+"No se pudo consultar Windows Update:\n"
+"\n"
+"{e}"
+msgstr ""
+"Could not contact Windows Update:\n"
+"\n"
+"{e}"
+
+#: src/gui/results.rs:239
+msgid "Descargando catálogo offline wsusscn2.cab… {}%"
+msgstr "Downloading offline catalog wsusscn2.cab… {}%"
+
+#: src/gui/results.rs:250
+msgid "Procesando"
+msgstr "Processing"
+
+#: src/gui/results.rs:286
+#: src/gui/results.rs:327
+msgid "{label}: cancelada"
+msgstr "{label}: cancelled"
+
+#: src/gui/results.rs:287
+#: src/gui/results.rs:328
+msgid "{label}: operación cancelada"
+msgstr "{label}: operation cancelled"
+
+#: src/gui/results.rs:303
+msgid "{label}: {n_failed} de {} con problemas"
+msgstr "{label}: {n_failed} of {} had problems"
+
+#: src/gui/results.rs:320
+msgid "{label}: {} ({} elemento(s))"
+msgstr "{label}: {} ({} item(s))"
+
+#: src/gui/results.rs:338
+msgid "{label}: no se pudo completar la operación"
+msgstr "{label}: the operation could not be completed"
+
+#: src/gui/results.rs:351
+msgid "No se ha reintentado: hay otra operación en curso; vuelve a intentarlo cuando termine."
+msgstr "Not retried: another operation is in progress; try again when it finishes."
+
+#: src/gui/results.rs:357
+msgid "{label}: reintentando {}"
+msgstr "{label}: retrying {}"
+
+#: src/gui/results.rs:392
+msgid "Ocultada(s)"
+msgstr "Hidden"
+
+#: src/gui/results.rs:394
+msgid "Mostrada(s)"
+msgstr "Unhidden"
+
+#: src/gui/results.rs:401
+msgid "con error"
+msgstr "failed"
+
+#: src/gui/results.rs:401
+msgid "con errores"
+msgstr "failed"
+
+#: src/gui/results.rs:410
+msgid ""
+"Algunas actualizaciones no se pudieron ocultar:\n"
+"\n"
+"{}"
+msgstr ""
+"Some updates could not be hidden:\n"
+"\n"
+"{}"
+
+#: src/gui/results.rs:415
+msgid ""
+"Algunas actualizaciones no se pudieron mostrar:\n"
+"\n"
+"{}"
+msgstr ""
+"Some updates could not be unhidden:\n"
+"\n"
+"{}"
+
+#: src/gui/results.rs:429
+msgid ""
+"No se pudo ocultar la actualización.\n"
+"\n"
+"{e}"
+msgstr ""
+"Could not hide the update.\n"
+"\n"
+"{e}"
+
+#: src/gui/results.rs:431
+msgid ""
+"No se pudo mostrar la actualización.\n"
+"\n"
+"{e}"
+msgstr ""
+"Could not unhide the update.\n"
+"\n"
+"{e}"
+
+#: src/gui/results.rs:436
+msgid "Error al ocultar/mostrar"
+msgstr "Error hiding/unhiding"
+
+#: src/gui/results.rs:437
+msgid "Error al ocultar/mostrar: {e}"
+msgstr "Error hiding/unhiding: {e}"
+
+#: src/gui/results.rs:449
+msgid "wsusscn2.cab descargado ({} MB) en {}"
+msgstr "wsusscn2.cab downloaded ({} MB) to {}"
+
+#: src/gui/results.rs:458
+#: src/gui/results.rs:462
+msgid "Descarga de wsusscn2.cab cancelada."
+msgstr "wsusscn2.cab download cancelled."
+
+#: src/gui/results.rs:459
+msgid "Descarga de wsusscn2.cab cancelada"
+msgstr "wsusscn2.cab download cancelled"
+
+#: src/gui/results.rs:467
+msgid ""
+"No se pudo descargar wsusscn2.cab:\n"
+"\n"
+"{e}"
+msgstr ""
+"Could not download wsusscn2.cab:\n"
+"\n"
+"{e}"
+
+#: src/gui/results.rs:471
+#: src/gui/results.rs:472
+msgid "Error al descargar wsusscn2.cab: {e}"
+msgstr "Error downloading wsusscn2.cab: {e}"
+
+#: src/gui/results.rs:499
+msgid "No se encontraron las actualizaciones indicadas (puede que ya se hayan aplicado)."
+msgstr "The specified updates were not found (they may have been applied already)."
+
+#: src/gui/results.rs:528
+msgid "Ajustes aplicados: {}"
+msgstr "Settings applied: {}"
+
+#: src/gui/results.rs:532
+msgid "Opciones aplicadas."
+msgstr "Options applied."
+
+#: src/gui/results.rs:536
+msgid ""
+"Algunos ajustes no se pudieron aplicar:\n"
+"\n"
+"{}"
+msgstr ""
+"Some settings could not be applied:\n"
+"\n"
+"{}"
+
+#: src/gui/tray.rs:21
+#: src/gui/window.rs:131
+msgid "{APP_TITLE} — Gestor de Windows Update"
+msgstr "{APP_TITLE} — Windows Update Manager"
+
+#: src/gui/tray.rs:34
+msgid "Icono en la bandeja del sistema activado"
+msgstr "System tray icon enabled"
+
+#: src/gui/tray.rs:75
+msgid "ferreupd ha encontrado {}."
+msgstr "ferreupd has found {}."
+
+#: src/gui/tray.rs:79
+msgid "actualización pendiente"
+msgstr "pending update"
+
+#: src/gui/tray.rs:80
+msgid "actualizaciones pendientes"
+msgstr "pending updates"
+
+#: src/gui/tray.rs:127
+msgid "Salir"
+msgstr "Exit"
+
+#: src/gui/tray.rs:164
+msgid "Hay una operación en curso. Espera a que termine antes de salir."
+msgstr "An operation is in progress. Wait for it to finish before exiting."
+
+#: src/gui/tray.rs:208
+msgid "Búsqueda automática programada iniciada"
+msgstr "Scheduled automatic check started"
+
+#: src/gui/tray.rs:217
+msgid "Búsqueda automática pendiente"
+msgstr "Automatic check pending"
+
+#: src/gui/tray.rs:218
+msgid "El equipo no ha estado inactivo el tiempo configurado; la búsqueda de actualizaciones sigue pendiente."
+msgstr "The computer has not been idle for the configured time; the update check is still pending."
+
+#: src/gui/tray.rs:244
+msgid "No se pudo abrir el navegador sin permisos de administrador; dirección copiada: {url}"
+msgstr "Could not open the browser without administrator rights; address copied: {url}"
+
+#: src/gui/tray.rs:248
+msgid "No se pudo abrir el navegador; dirección copiada: {url}"
+msgstr "Could not open the browser; address copied: {url}"
+
+#: src/gui/tray.rs:268
+msgid "Tamaño"
+msgstr "Size"
+
+#: src/gui/tray.rs:272
+msgid "descendente"
+msgstr "descending"
+
+#: src/gui/tray.rs:274
+msgid "ascendente"
+msgstr "ascending"
+
+#: src/gui/tray.rs:276
+msgid "Lista ordenada por {} ({dir})"
+msgstr "List sorted by {} ({dir})"
+
+#: src/gui/window.rs:150
+msgid "No se pudo crear la ventana: {e}"
+msgstr "Could not create the window: {e}"
+
+#: src/gui/window.rs:502
+msgid "ferreupd está instalando o descargando actualizaciones"
+msgstr "ferreupd is installing or downloading updates"
+
+#: src/gui/window.rs:516
+msgid "Hay una operación en curso. Espera a que termine antes de cerrar."
+msgstr "An operation is in progress. Wait for it to finish before closing."
+
+#: src/info.rs:81
+msgid "No se pudo leer CurrentVersion del registro"
+msgstr "Could not read CurrentVersion from the registry"
+
+#: src/info.rs:83
+msgid "Producto : {} ({})"
+msgstr "Product  : {} ({})"
+
+#: src/info.rs:86
+msgid "Versión  : {}  build {}.{}"
+msgstr "Version  : {}  build {}.{}"
+
+#: src/info.rs:97
+msgid "Reinicio pendiente (CBS) : {}"
+msgstr "Restart pending (CBS)    : {}"
+
+#: src/info.rs:101
+msgid "Reinicio pendiente (WU)  : {}"
+msgstr "Restart pending (WU)     : {}"
+
+#: src/info.rs:105
+msgid "Reinicio pendiente (ficheros) : {}"
+msgstr "Restart pending (files)  : {}"
+
+#: src/main.rs:212
+msgid "aviso: falta el idioma tras -lang; se usa el de siempre. Disponibles: {codes}"
+msgstr "warning: the language is missing after -lang; the usual one is used. Available: {codes}"
+
+#: src/main.rs:214
+msgid "aviso: no hay idioma «{l}»; se usa el de siempre. Disponibles: {codes}"
+msgstr "warning: there is no language “{l}”; the usual one is used. Available: {codes}"
+
+#: src/main.rs:340
+msgid "pista: {first}"
+msgstr "hint: {first}"
+
+#: src/main.rs:368
+#: src/main.rs:421
+msgid "Uso:"
+msgstr "Usage:"
+
+#: src/main.rs:370
+msgid "Órdenes"
+msgstr "Commands"
+
+#: src/main.rs:377
+msgid "Muestra la ayuda"
+msgstr "Print help"
+
+#: src/main.rs:386
+msgid "Argumentos"
+msgstr "Arguments"
+
+#: src/main.rs:407
+msgid "Muestra la versión"
+msgstr "Print version"
+
+#: src/main.rs:413
+msgid "Muestra la ayuda general o la de una orden"
+msgstr "Print this message or the help of the given subcommand(s)"
+
+#: src/main.rs:417
+msgid "Orden (y subórdenes)"
+msgstr "Command (and subcommands)"
+
+#: src/main.rs:443
+msgid "error: no existe la orden «{p}»"
+msgstr "error: there is no command '{p}'"
+
+#: src/main.rs:549
+msgid ""
+"ferreupd ha encontrado un error interno y tiene que cerrarse.\n"
+"\n"
+"{info}\n"
+"\n"
+"Versión {}"
+msgstr ""
+"ferreupd has encountered an internal error and needs to close.\n"
+"\n"
+"{info}\n"
+"\n"
+"Version {}"
+
+#: src/main.rs:644
+msgid "Consulta WUA: {criteria} (online={online})"
+msgstr "WUA query: {criteria} (online={online})"
+
+#: src/main.rs:652
+msgid "Sin resultados."
+msgstr "No results."
+
+#: src/main.rs:655
+msgid "{} actualizacion(es):"
+msgstr "{} update(s):"
+
+#: src/main.rs:663
+msgid " | EN BLACKLIST"
+msgstr " | BLACKLISTED"
+
+#: src/main.rs:669
+msgid "- {} | {} | {:.1} MB | descargada={} | oculta={} | obligatoria={}{}"
+msgstr "- {} | {} | {:.1} MB | downloaded={} | hidden={} | mandatory={}{}"
+
+#: src/main.rs:687
+msgid "Historial vacio."
+msgstr "History is empty."
+
+#: src/main.rs:709
+msgid "codigo no valido: {code}"
+msgstr "invalid code: {code}"
+
+#: src/main.rs:715
+msgid "0x{n:08X}: (sin descripcion en la tabla WU_E_* de WuMgr)"
+msgstr "0x{n:08X}: (no description in WuMgr's WU_E_* table)"
+
+#: src/main.rs:720
+msgid "  origen probable: CBS (servicing del sistema; ver %SystemRoot%\\Logs\\CBS\\CBS.log)"
+msgstr "  likely source: CBS (system servicing; see %SystemRoot%\\Logs\\CBS\\CBS.log)"
+
+#: src/main.rs:727
+msgid ""
+"\n"
+"Pista:\n"
+"{h}"
+msgstr ""
+"\n"
+"Hint:\n"
+"{h}"
+
+#: src/main.rs:741
+msgid "indica --kb <KB> o --all"
+msgstr "specify --kb <KB> or --all"
+
+#: src/main.rs:744
+msgid "usa --kb o --all, no los dos"
+msgstr "use --kb or --all, not both"
+
+#: src/main.rs:750
+msgid "KB no valido"
+msgstr "invalid KB"
+
+#: src/main.rs:768
+msgid "omitida (oculta): {}"
+msgstr "skipped (hidden): {}"
+
+#: src/main.rs:773
+msgid "omitida (blacklist): {}"
+msgstr "skipped (blacklist): {}"
+
+#: src/main.rs:779
+msgid "ninguna actualizacion coincide"
+msgstr "no update matches"
+
+#: src/main.rs:787
+msgid "Resultado de la llamada: {} (hr=0x{:08X})"
+msgstr "Call result: {} (hr=0x{:08X})"
+
+#: src/main.rs:795
+msgid " | requiere reinicio"
+msgstr " | restart required"
+
+#: src/main.rs:807
+msgid "      pista: {first}"
+msgstr "      hint: {first}"
+
+#: src/main.rs:813
+msgid "Windows pide reiniciar para completar la instalacion."
+msgstr "Windows needs a restart to complete the installation."
+
+#: src/main.rs:819
+msgid "la operacion no se completo ({}, hr=0x{:08X})"
+msgstr "the operation did not complete ({}, hr=0x{:08X})"
+
+#: src/main.rs:829
+msgid "Descargando {} actualizacion(es)..."
+msgstr "Downloading {} update(s)..."
+
+#: src/main.rs:836
+msgid "Plan ({} actualizacion(es)):"
+msgstr "Plan ({} update(s)):"
+
+#: src/main.rs:843
+msgid "Sin --yes no se instala nada (esto modifica el sistema y necesita administrador)."
+msgstr "Nothing is installed without --yes (this changes the system and requires administrator rights)."
+
+#: src/main.rs:854
+#: src/main.rs:897
+#: src/wu.rs:1402
+msgid "KB no valido: {kb}"
+msgstr "invalid KB: {kb}"
+
+#: src/main.rs:857
+msgid "Sin --yes no se desinstala nada ({want})."
+msgstr "Nothing is uninstalled without --yes ({want})."
+
+#: src/main.rs:862
+msgid "{want} no aparece como actualizacion instalada."
+msgstr "{want} does not appear as an installed update."
+
+#: src/main.rs:870
+msgid "Ocultada"
+msgstr "Hidden"
+
+#: src/main.rs:872
+msgid "Visible"
+msgstr "Visible"
+
+#: src/main.rs:887
+msgid "Lista negra vacia ({p})."
+msgstr "The blacklist is empty ({p})."
+
+#: src/main.rs:902
+msgid "Anadido {k} -> {p}"
+msgstr "Added {k} -> {p}"
+
+#: src/main.rs:904
+msgid "{k} ya estaba en la lista negra."
+msgstr "{k} was already in the blacklist."
+
+#: src/main.rs:912
+msgid "Quitado {k} de {p}"
+msgstr "Removed {k} from {p}"
+
+#: src/main.rs:914
+msgid "{k} no estaba en la lista negra."
+msgstr "{k} was not in the blacklist."
+
+#: src/main.rs:933
+msgid "no se pudo leer {path}: {e}"
+msgstr "could not read {path}: {e}"
+
+#: src/main.rs:936
+msgid "Registro : {} ({} MB analizados del final)"
+msgstr "Log : {} ({} MB analyzed from the end)"
+
+#: src/main.rs:943
+msgid "Ultima fase iniciada    : {}"
+msgstr "Last phase started      : {}"
+
+#: src/main.rs:950
+msgid "Ultima fase completada  : {}{hr}"
+msgstr "Last phase completed    : {}{hr}"
+
+#: src/main.rs:960
+msgid "Componentes no encontrados: {} (top: {})"
+msgstr "Components not found    : {} (top: {})"
+
+#: src/main.rs:971
+msgid "Idiomas afectados       : {}"
+msgstr "Affected languages      : {}"
+
+#: src/main.rs:981
+msgid "Manifiestos marcados    : {} ({})"
+msgstr "Flagged manifests       : {} ({})"
+
+#: src/main.rs:989
+msgid "Fallos de resolucion    : {}"
+msgstr "Resolution failures     : {}"
+
+#: src/main.rs:992
+msgid "Reparacion automatica   : {}"
+msgstr "Automatic repair        : {}"
+
+#: src/main.rs:995
+msgid "Detalle reparacion      : {s}"
+msgstr "Repair details          : {s}"
+
+#: src/main.rs:998
+msgid "Corrupcion detectada    : {s}"
+msgstr "Corruption detected     : {s}"
+
+#: src/main.rs:1001
+msgid "Reparado                : {s}"
+msgstr "Repaired                : {s}"
+
+#: src/main.rs:1007
+msgid "Veredicto:"
+msgstr "Verdict:"
+
+#: src/manual.rs:120
+msgid "WUA no proporcionó URL de descarga para esta actualización"
+msgstr "WUA did not provide a download URL for this update"
+
+#: src/manual.rs:123
+#: src/manual.rs:275
+#: src/net.rs:480
+msgid "no se puede crear {}: {e}"
+msgstr "cannot create {}: {e}"
+
+#: src/manual.rs:150
+msgid "{}: el contenido descargado no coincide con el hash de su nombre ({url})"
+msgstr "{}: the downloaded content does not match the hash in its name ({url})"
+
+#: src/manual.rs:203
+msgid "Descargado en {}"
+msgstr "Downloaded to {}"
+
+#: src/manual.rs:255
+#: src/manual.rs:302
+msgid "no se pudo ejecutar {}: {e}"
+msgstr "could not run {}: {e}"
+
+#: src/manual.rs:273
+msgid "no se puede vaciar {}: {e}"
+msgstr "cannot empty {}: {e}"
+
+#: src/manual.rs:285
+msgid "ruta no válida: {}"
+msgstr "invalid path: {}"
+
+#: src/manual.rs:289
+msgid "no se puede descomprimir {}: falta tar.exe (Windows 10 1803 o posterior)"
+msgstr "cannot extract {}: tar.exe is missing (Windows 10 1803 or later)"
+
+#: src/manual.rs:310
+msgid "no se pudo descomprimir {}: {}"
+msgstr "could not extract {}: {}"
+
+#: src/manual.rs:378
+#: src/manual.rs:519
+msgid "tipo de archivo no soportado: {}"
+msgstr "unsupported file type: {}"
+
+#: src/manual.rs:393
+msgid "no se instala {}: el nombre no lleva el hash de Windows Update y no se puede comprobar que sea el fichero de esta actualización"
+msgstr "not installed {}: the name does not carry the Windows Update hash, so it cannot be checked that it is this update's file"
+
+#: src/manual.rs:404
+msgid "no se instala: {e}"
+msgstr "not installed: {e}"
+
+#: src/manual.rs:420
+msgid "código {:?}"
+msgstr "code {:?}"
+
+#: src/manual.rs:435
+msgid "msiexec: código {:?} {}"
+msgstr "msiexec: code {:?} {}"
+
+#: src/manual.rs:456
+msgid "{}: código {:?} {}"
+msgstr "{}: code {:?} {}"
+
+#: src/manual.rs:473
+msgid "dism /Get-PackageInfo: código {:?} {}"
+msgstr "dism /Get-PackageInfo: code {:?} {}"
+
+#: src/manual.rs:481
+msgid "dism: el paquete no aplica a esta edición (omitido)"
+msgstr "dism: the package does not apply to this edition (skipped)"
+
+#: src/manual.rs:497
+msgid "dism: código {:?} {}"
+msgstr "dism: code {:?} {}"
+
+#: src/manual.rs:511
+msgid "{}: no contiene .msu/.msi/.cab/.exe"
+msgstr "{}: does not contain a .msu/.msi/.cab/.exe"
+
+#: src/manual.rs:638
+msgid "la actualización no tiene KB asociado"
+msgstr "the update has no associated KB"
+
+#: src/manual.rs:663
+msgid "wusa /kb:{digits}: código {:?} {}"
+msgstr "wusa /kb:{digits}: code {:?} {}"
+
+#: src/net.rs:56
+msgid "URL no soportada: {u}"
+msgstr "unsupported URL: {u}"
+
+#: src/net.rs:69
+msgid "puerto no valido: {p}"
+msgstr "invalid port: {p}"
+
+#: src/net.rs:81
+msgid "URL sin host: {u}"
+msgstr "URL without host: {u}"
+
+#: src/net.rs:255
+msgid "no se pudo iniciar WinHTTP"
+msgstr "could not start WinHTTP"
+
+#: src/net.rs:265
+msgid "no se puede conectar con {}"
+msgstr "cannot connect to {}"
+
+#: src/net.rs:284
+msgid "no se pudo crear la petición HTTP"
+msgstr "could not create the HTTP request"
+
+#: src/net.rs:306
+msgid "envío HTTP: {e}"
+msgstr "HTTP send: {e}"
+
+#: src/net.rs:308
+msgid "respuesta HTTP: {e}"
+msgstr "HTTP response: {e}"
+
+#: src/net.rs:468
+msgid "{} no es una carpeta protegida; como administrador no se descarga ahí"
+msgstr "{} is not a protected folder; as administrator nothing is downloaded there"
+
+#: src/net.rs:527
+#: src/net.rs:583
+msgid "no se puede renombrar a {}: {e}"
+msgstr "cannot rename to {}: {e}"
+
+#: src/net.rs:610
+msgid "{last_err} (tras {attempts} intentos; lo descargado se conserva y la próxima vez seguirá desde ahí)"
+msgstr "{last_err} (after {attempts} attempts; what was downloaded is kept and next time it will resume from there)"
+
+#: src/net.rs:681
+msgid "redirección sin Location (HTTP {})"
+msgstr "redirect without Location (HTTP {})"
+
+#: src/net.rs:685
+msgid "redirección insegura de https a http: {next}"
+msgstr "insecure redirect from https to http: {next}"
+
+#: src/net.rs:704
+msgid "el fichero ha cambiado en el servidor; se descarga de nuevo"
+msgstr "the file has changed on the server; downloading it again"
+
+#: src/net.rs:711
+msgid "el servidor devolvió un rango distinto; se descarga de nuevo"
+msgstr "the server returned a different range; downloading again"
+
+#: src/net.rs:718
+msgid "rango no válido; se descarga de nuevo"
+msgstr "invalid range; downloading again"
+
+#: src/net.rs:721
+#: src/net.rs:724
+msgid "HTTP {s} al descargar {current}"
+msgstr "HTTP {s} while downloading {current}"
+
+#: src/net.rs:732
+msgid "no hay espacio en {}: faltan {} MB"
+msgstr "not enough space on {}: {} MB more needed"
+
+#: src/net.rs:781
+msgid "descarga incompleta de {current}: {done} de {total} bytes"
+msgstr "incomplete download of {current}: {done} of {total} bytes"
+
+#: src/net.rs:789
+msgid "demasiadas redirecciones"
+msgstr "too many redirects"
+
+#: src/net.rs:809
+msgid "error de escritura en {}: {e}"
+msgstr "write error in {}: {e}"
+
+#: src/net.rs:833
+#: src/net.rs:848
+msgid "error de red durante la descarga: {e}"
+msgstr "network error during the download: {e}"
+
+#: src/net.rs:858
+msgid "el servidor no dio el tamaño y ya van más de {} GB; se detiene"
+msgstr "the server did not give the size and more than {} GB have been received; stopping"
+
+#: src/trust.rs:307
+msgid "{}: {why}; como administrador no se escribe ahí"
+msgstr "{}: {why}; as administrator nothing is written there"
+
+#: src/trust.rs:313
+msgid "no es la ruta de un fichero"
+msgstr "not a file path"
+
+#: src/trust.rs:340
+msgid "no se pueden leer sus atributos"
+msgstr "its attributes cannot be read"
+
+#: src/trust.rs:345
+msgid "es un enlace o una carpeta"
+msgstr "it is a link or a folder"
+
+#: src/trust.rs:348
+msgid "tiene otros enlaces duros"
+msgstr "it has other hard links"
+
+#: src/trust.rs:352
+msgid "pasa por un enlace o una unión"
+msgstr "it goes through a link or a junction"
+
+#: src/trust.rs:419
+msgid "{} pasa por un enlace o una unión; como administrador no se escribe ahí"
+msgstr "{} goes through a link or a junction; as administrator nothing is written there"
+
+#: src/trust.rs:590
+msgid "la carpeta protegida {} no quedó con los permisos esperados"
+msgstr "the protected folder {} did not get the expected permissions"
+
+#: src/trust.rs:620
+msgid "{} existe con permisos que no son de fiar y no se puede apartar: {e}"
+msgstr "{} exists with untrusted permissions and cannot be moved aside: {e}"
+
+#: src/trust.rs:626
+msgid "no se puede preparar la carpeta protegida {}"
+msgstr "cannot prepare the protected folder {}"
+
+#: src/trust.rs:689
+msgid "no se puede abrir {}: {e}"
+msgstr "cannot open {}: {e}"
+
+#: src/trust.rs:695
+msgid "{}: el contenido no coincide con el hash de Windows Update (SHA-1 {}, se esperaba {})"
+msgstr "{}: the content does not match the Windows Update hash (SHA-1 {}, expected {})"
+
+#: src/trust.rs:865
+msgid "firma digital no válida o ausente (0x{:08X})"
+msgstr "digital signature missing or not valid (0x{:08X})"
+
+#: src/trust.rs:888
+msgid "sin datos del firmante"
+msgstr "no signer data"
+
+#: src/trust.rs:892
+msgid "sin cadena de certificados del firmante"
+msgstr "no certificate chain for the signer"
+
+#: src/trust.rs:921
+msgid "la firma no es de Microsoft (la cadena no termina en una raíz de Microsoft)"
+msgstr "the signature is not from Microsoft (the chain does not end in a Microsoft root)"
+
+#: src/tweaks.rs:102
+msgid "Se requieren permisos de administrador para cambiar esta opción."
+msgstr "Administrator rights are required to change this option."
+
+#: src/tweaks.rs:401
+msgid "Hay un servidor WSUS configurado ({server}) que no puso ferreupd; bloquear lo sustituiría y no se podría recuperar. Si sobra, pide al administrador que lo quite."
+msgstr "A WSUS server is configured ({server}) that ferreupd did not set; blocking would replace it and it could not be recovered. If it is not needed, ask the administrator to remove it."
+
+#: src/tweaks.rs:424
+msgid "Hay un servidor WSUS configurado ({server}) que no puso ferreupd; no se quita. Si sobra, pide al administrador que lo cambie."
+msgstr "A WSUS server is configured ({server}) that ferreupd did not set; it is not removed. If it is not needed, ask the administrator to change it."
+
+#: src/tweaks.rs:559
+msgid "SD a SDDL: {e}"
+msgstr "SD to SDDL: {e}"
+
+#: src/tweaks.rs:583
+#: src/tweaks.rs:590
+msgid "SDDL a SD: {e}"
+msgstr "SDDL to SD: {e}"
+
+#: src/tweaks.rs:740
+msgid "{name}: {e} (se ha deshecho lo anterior)"
+msgstr "{name}: {e} (the previous changes were undone)"
+
+#: src/tweaks.rs:742
+msgid "{name}: {e}; además, al deshacer: {}"
+msgstr "{name}: {e}; also, while undoing: {}"
+
+#: src/tweaks.rs:788
+#: src/tweaks.rs:912
+#: src/tweaks.rs:929
+msgid "servicio {name}: {e}"
+msgstr "service {name}: {e}"
+
+#: src/tweaks.rs:838
+msgid "(no se pudieron enumerar)"
+msgstr "(could not be enumerated)"
+
+#: src/tweaks.rs:855
+#: src/tweaks.rs:963
+msgid "abrir wuauserv: {e}"
+msgstr "open wuauserv: {e}"
+
+#: src/tweaks.rs:861
+#: src/tweaks.rs:869
+msgid "estado de wuauserv: {e}"
+msgstr "wuauserv status: {e}"
+
+#: src/tweaks.rs:863
+msgid "estaba arrancando; se espera a que termine"
+msgstr "it was starting; waiting for it to finish"
+
+#: src/tweaks.rs:866
+msgid "se estaba deteniendo; se espera a que termine"
+msgstr "it was stopping; waiting for it to finish"
+
+#: src/tweaks.rs:873
+msgid "no se detiene wuauserv porque dependen de él servicios en marcha: {}"
+msgstr "wuauserv is not stopped because running services depend on it: {}"
+
+#: src/tweaks.rs:879
+msgid "detener wuauserv: {e}"
+msgstr "stop wuauserv: {e}"
+
+#: src/tweaks.rs:881
+msgid "wuauserv no se ha detenido en {STEP_SECS} s"
+msgstr "wuauserv did not stop within {STEP_SECS} s"
+
+#: src/tweaks.rs:883
+msgid "detenido"
+msgstr "stopped"
+
+#: src/tweaks.rs:886
+msgid "iniciar wuauserv: {e}"
+msgstr "start wuauserv: {e}"
+
+#: src/tweaks.rs:888
+msgid "wuauserv no ha llegado a iniciarse en {STEP_SECS} s"
+msgstr "wuauserv did not start within {STEP_SECS} s"
+
+#: src/tweaks.rs:890
+msgid "iniciado"
+msgstr "started"
+
+#: src/tweaks.rs:922
+msgid "el servicio {name} no se ha detenido"
+msgstr "the {name} service did not stop"
+
+#: src/tweaks.rs:938
+msgid "iniciar {name}: {e}"
+msgstr "start {name}: {e}"
+
+#: src/tweaks.rs:943
+msgid "el servicio {name} no ha llegado a iniciarse"
+msgstr "the {name} service did not start"
+
+#: src/tweaks.rs:979
+msgid "configurar wuauserv: {e}"
+msgstr "configure wuauserv: {e}"
+
+#: src/tweaks.rs:986
+msgid "wuauserv queda deshabilitado, pero sigue en marcha hasta reiniciar: {e}"
+msgstr "wuauserv is now disabled, but keeps running until restart: {e}"
+
+#: src/tweaks.rs:991
+msgid "Windows ha vuelto a habilitar wuauserv justo después de deshabilitarlo (lo hace el propio cliente de Windows Update si algún programa lo está usando). Vuelve a intentarlo cuando no haya ninguna búsqueda en curso."
+msgstr "Windows re-enabled wuauserv right after it was disabled (the Windows Update client itself does this if a program is using it). Try again when no search is running."
+
+#: src/tweaks.rs:1058
+msgid "no se pudo ejecutar {program}: {e}"
+msgstr "could not run {program}: {e}"
+
+#: src/tweaks.rs:1192
+msgid ""
+"Por seguridad, «Ejecutarse siempre como administrador» solo se puede activar con ferreupd instalado en Archivos de programa.\n"
+"\n"
+"Ahora se ejecuta desde {}, una carpeta que cualquier programa sin permisos puede modificar: si sustituyera el exe, la tarea lo ejecutaría como administrador sin pedir confirmación."
+msgstr ""
+"For security, “Always run as administrator” can only be turned on with ferreupd installed in Program Files.\n"
+"\n"
+"It is now running from {}, a folder that any program without special rights can modify: if the exe were replaced, the task would run it as administrator without asking for confirmation."
+
+#: src/tweaks.rs:1207
+msgid "no se pudo escribir {}: {e}"
+msgstr "could not write {}: {e}"
+
+#: src/tweaks.rs:1221
+msgid "No se pudo crear la tarea programada (¿administrador?): {txt}"
+msgstr "Could not create the scheduled task (administrator?): {txt}"
+
+#: src/tweaks.rs:1237
+msgid "No se pudo borrar la tarea programada {name}: {txt}"
+msgstr "Could not delete the scheduled task {name}: {txt}"
+
+#: src/tweaks.rs:1297
+msgid "No se pudo ejecutar la tarea programada"
+msgstr "Could not run the scheduled task"
+
+#: src/tweaks.rs:1304
+#: src/tweaks.rs:1307
+#: src/tweaks.rs:1310
+msgid "Programador de tareas: {e}"
+msgstr "Task Scheduler: {e}"
+
+#: src/tweaks.rs:1315
+msgid "tarea {TASK_NAME}: {e}"
+msgstr "task {TASK_NAME}: {e}"
+
+#: src/tweaks.rs:1323
+msgid "la tarea no apunta a este ferreupd en una carpeta protegida: {cmd}"
+msgstr "the task does not point to this ferreupd in a protected folder: {cmd}"
+
+#: src/tweaks.rs:1328
+msgid "la tarea no tiene una acción de ejecución"
+msgstr "the task has no run action"
+
+#: src/tweaks.rs:1334
+msgid "No se pudo ejecutar la tarea programada: {e}"
+msgstr "Could not run the scheduled task: {e}"
+
+#: src/tweaks.rs:1353
+#: src/tweaks.rs:1361
+#: src/tweaks.rs:1368
+msgid "token no válido: {token}"
+msgstr "invalid token: {token}"
+
+#: src/tweaks.rs:1356
+#: src/tweaks.rs:1359
+#: src/tweaks.rs:1360
+msgid "valor no válido: {v}"
+msgstr "invalid value: {v}"
+
+#: src/tweaks.rs:1381
+msgid "error interno al registrar Microsoft Update"
+msgstr "internal error while registering Microsoft Update"
+
+#: src/tweaks.rs:1386
+msgid "opción desconocida: {k}"
+msgstr "unknown option: {k}"
+
+#: src/wu.rs:231
+msgid "Operación cancelada"
+msgstr "Operation cancelled"
+
+#: src/wu.rs:321
+msgid "No iniciada"
+msgstr "Not started"
+
+#: src/wu.rs:322
+msgid "En progreso"
+msgstr "In progress"
+
+#: src/wu.rs:323
+msgid "Correcta"
+msgstr "Succeeded"
+
+#: src/wu.rs:324
+msgid "Correcta con errores"
+msgstr "Succeeded with errors"
+
+#: src/wu.rs:325
+msgid "FALLIDA"
+msgstr "FAILED"
+
+#: src/wu.rs:326
+msgid "Cancelada"
+msgstr "Cancelled"
+
+#: src/wu.rs:665
+msgid "origen de actualizaciones desconocido: «{src}» (no está registrado en Windows Update)"
+msgstr "unknown update source: “{src}” (it is not registered in Windows Update)"
+
+#: src/wu.rs:943
+msgid "se ha perdido la conexión con el servicio Windows Update (¿se ha reiniciado wuauserv?)"
+msgstr "the connection to the Windows Update service was lost (was wuauserv restarted?)"
+
+#: src/wu.rs:955
+msgid "Windows Update no ha respondido a la cancelación"
+msgstr "Windows Update did not respond to the cancellation"
+
+#: src/wu.rs:1032
+msgid "Windows Update interrumpió la búsqueda"
+msgstr "Windows Update interrupted the search"
+
+#: src/wu.rs:1037
+msgid "Windows Update devolvió un error al buscar actualizaciones"
+msgstr "Windows Update returned an error while searching for updates"
+
+#: src/wu.rs:1041
+msgid "La búsqueda terminó con errores y puede estar incompleta: {}"
+msgstr "The search finished with errors and may be incomplete: {}"
+
+#: src/wu.rs:1045
+msgid "La búsqueda terminó con errores y puede estar incompleta"
+msgstr "The search finished with errors and may be incomplete"
+
+#: src/wu.rs:1104
+msgid "aviso: {w}"
+msgstr "warning: {w}"
+
+#: src/wu.rs:1165
+msgid "no se pudo leer el resultado: {e}"
+msgstr "the result could not be read: {e}"
+
+#: src/wu.rs:1485
+msgid "no hay ninguna actualizacion pendiente con {want}"
+msgstr "there is no pending update with {want}"
+
+#: src/wu.rs:1514
+msgid "Instalación"
+msgstr "Installation"
+
+#: src/wu.rs:1515
+msgid "Desinstalación"
+msgstr "Uninstallation"
+
+#. clap
+msgid "Gestor de Windows Update en Rust (port de WuMgr)"
+msgstr "Windows Update manager written in Rust (port of WuMgr)"
+
+#. clap
+msgid ""
+"Sin argumentos (o doble clic en el Explorador) se abre la interfaz gráfica.\n"
+"Ejemplos CLI:\n"
+"  ferreupd search                  actualizaciones pendientes\n"
+"  ferreupd install --kb KB5143579 --yes\n"
+"  ferreupd diag                    diagnóstico de %SystemRoot%\\Logs\\CBS\\CBS.log"
+msgstr ""
+"With no arguments (or a double-click in File Explorer) the graphical interface opens.\n"
+"CLI examples:\n"
+"  ferreupd search                  pending updates\n"
+"  ferreupd install --kb KB5143579 --yes\n"
+"  ferreupd diag                    diagnosis of %SystemRoot%\\Logs\\CBS\\CBS.log"
+
+#. clap
+msgid "Busca actualizaciones (por defecto, las pendientes: IsInstalled=0)"
+msgstr "Searches for updates (by default, pending ones: IsInstalled=0)"
+
+#. clap
+msgid "Lista las ya instaladas (IsInstalled=1)"
+msgstr "Lists installed updates instead (IsInstalled=1)"
+
+#. clap
+msgid "Usa la cache local en lugar de consultar Windows Update"
+msgstr "Uses the local cache instead of querying Windows Update"
+
+#. clap
+msgid "Filtra por texto en el titulo (sin distinguir mayusculas)"
+msgstr "Filters by text in the title (case-insensitive)"
+
+#. clap
+msgid "Historial de actualizaciones (mas recientes primero)"
+msgstr "Update history (most recent first)"
+
+#. clap
+msgid "Numero de entradas a mostrar"
+msgstr "Number of entries to show"
+
+#. clap
+msgid "Explica un codigo de error de Windows Update (p. ej. 0x800f081f)"
+msgstr "Explains a Windows Update error code (e.g. 0x800f081f)"
+
+#. clap
+msgid "Codigo en hexadecimal (se acepta con o sin prefijo 0x)"
+msgstr "Hexadecimal code (with or without the 0x prefix)"
+
+#. clap
+msgid "Datos del sistema: version, edicion y reinicio pendiente"
+msgstr "System information: version, edition and pending restart"
+
+#. clap
+msgid "Descarga una actualizacion (o todas) sin instalarla. Requiere administrador"
+msgstr "Downloads an update (or all of them) without installing it. Requires administrator"
+
+#. clap
+msgid "KB a descargar (p. ej. 5143579 o KB5143579)"
+msgstr "KB to download (e.g. 5143579 or KB5143579)"
+
+#. clap
+msgid "Todas las pendientes"
+msgstr "All pending updates"
+
+#. clap
+msgid "Incluye tambien las que estan en la lista negra"
+msgstr "Also includes blacklisted updates"
+
+#. clap
+msgid "Descarga (si hace falta) e instala una actualizacion (o todas). Requiere administrador"
+msgstr "Downloads (if needed) and installs an update (or all of them). Requires administrator"
+
+#. clap
+msgid "KB a instalar"
+msgstr "KB to install"
+
+#. clap
+msgid "Confirma la operacion (sin esto solo muestra el plan)"
+msgstr "Confirms the operation (without it, only the plan is shown)"
+
+#. clap
+msgid "Desinstala una actualizacion instalada. Requiere administrador"
+msgstr "Uninstalls an installed update. Requires administrator"
+
+#. clap
+msgid "KB a desinstalar"
+msgstr "KB to uninstall"
+
+#. clap
+msgid "Confirma la operacion"
+msgstr "Confirms the operation"
+
+#. clap
+msgid "Oculta una actualizacion pendiente (deja de ofrecerse)"
+msgstr "Hides a pending update (it is no longer offered)"
+
+#. clap
+msgid "KB a ocultar"
+msgstr "KB to hide"
+
+#. clap
+msgid "Vuelve a mostrar una actualizacion oculta"
+msgstr "Shows a hidden update again"
+
+#. clap
+msgid "KB a mostrar"
+msgstr "KB to show"
+
+#. clap
+msgid "Lista negra de KB (config.ini)"
+msgstr "KB blacklist (config.ini)"
+
+#. clap
+msgid "Muestra la lista negra"
+msgstr "Shows the blacklist"
+
+#. clap
+msgid "Anade un KB a la lista negra"
+msgstr "Adds a KB to the blacklist"
+
+#. clap
+msgid "Quita un KB de la lista negra"
+msgstr "Removes a KB from the blacklist"
+
+#. clap
+msgid "Analiza CBS.log y explica por que falla una actualizacion"
+msgstr "Analyzes CBS.log and explains why an update fails"
+
+#. clap
+msgid "Ruta del registro (por defecto %SystemRoot%\\Logs\\CBS\\CBS.log)"
+msgstr "Log file path (default %SystemRoot%\\Logs\\CBS\\CBS.log)"
+
+#. clap
+msgid "MB a leer del final del registro (0 = entero)"
+msgstr "MB to read from the end of the log (0 = whole file)"
+

@@ -1,0 +1,12 @@
+# Español: idioma base de ferreupd.
+#
+# Los textos en español están escritos directamente en el código (t!/tf!), así que este
+# fichero solo lleva la cabecera con los datos del idioma. Para añadir un idioma, mira
+# lang/README.md.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+"X-Language-Name: Español\n"
+"X-Windows-LCID: 0x0C0A\n"
+"X-Decimal-Separator: ,\n"

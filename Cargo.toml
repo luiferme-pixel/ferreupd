@@ -1,0 +1,111 @@
+[package]
+name = "ferreupd"
+version = "0.5.0"
+edition = "2024"
+# let-chains, `<[T]>::as_chunks` y `is_multiple_of`.
+rust-version = "1.88"
+description = "ferreupd: gestor de Windows Update (port a Rust de WuMgr) via WUA COM API"
+license = "GPL-3.0-only"
+repository = "https://github.com/luiferme-pixel/ferreupd"
+readme = "README.md"
+keywords = ["windows-update", "wua", "win32", "updates", "gui"]
+categories = ["os::windows-apis", "gui", "command-line-utilities"]
+# Es un programa, no una biblioteca: no se publica en crates.io.
+publish = false
+
+[lints]
+workspace = true
+
+[workspace]
+members = ["i18n-macros"]
+
+# Lints de todo el workspace: `cargo clippy` a secas ya los aplica.
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_qualifications = "warn"
+
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+# Del grupo nursery, los que no dan falsos positivos en este codigo.
+use_self = "warn"
+redundant_clone = "warn"
+needless_pass_by_ref_mut = "warn"
+or_fun_call = "warn"
+# Win32 empaqueta enteros en WPARAM/LPARAM, LOWORD/HIWORD, COLORREF y coordenadas: esos
+# `as` son el contrato de la API, y `try_from` anadiria panics o cambiaria el signo.
+cast_possible_truncation = "allow"
+cast_possible_wrap = "allow"
+cast_sign_loss = "allow"
+cast_precision_loss = "allow"
+# Los HRESULT se escriben como en la documentacion de Microsoft (0x80240018).
+unreadable_literal = "allow"
+# El procedimiento de ventana y el despacho de ordenes son largos por naturaleza.
+too_many_lines = "allow"
+# Lo genera la macro `#[implement]` del crate windows.
+inline_always = "allow"
+# Un programa, no una API: no hacen falta.
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+must_use_candidate = "allow"
+module_name_repetitions = "allow"
+# Estado de la ventana y opciones de busqueda: bools independientes, no un enum.
+struct_excessive_bools = "allow"
+similar_names = "allow"
+many_single_char_names = "allow"
+# Duplicados de windows/windows-sys que no dependen de este crate.
+multiple_crate_versions = "allow"
+
+# Sin simbolos en el exe de release: los de las import libs que genera dlltool para el
+# crate `windows` llevan la ruta de compilacion (con el nombre de usuario), que
+# `--remap-path-prefix` no alcanza.
+[profile.release]
+strip = true
+# Un solo exe que se descarga: LTO completo y una sola unidad de codigo lo dejan en
+# ~2,1 MB (3,2 MB sin ellas). `panic = "abort"` no: el agente, la ventana y los handles de
+# WinHTTP limpian en `Drop`, y un panic tiene que desenrollar para que lo hagan.
+lto = "fat"
+codegen-units = 1
+
+[dependencies]
+ferreupd-i18n = { path = "i18n-macros" }
+chrono = { version = "0.4.46", default-features = false, features = ["clock", "std"] }
+clap = { version = "4.6.10", features = ["derive"] }
+windows = { version = "0.101", features = [
+    "std",
+    "Wdk_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_UpdateAgent",
+    "Win32_System_Com",
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_System_Ole",
+    "Win32_System_Variant",
+    "Win32_System_Console",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Registry",
+    "Win32_System_Services",
+    "Win32_System_Shutdown",
+    "Win32_System_SystemInformation",
+    "Win32_System_TaskScheduler",
+    "Win32_System_Threading",
+    "Win32_System_DataExchange",
+    "Win32_System_Memory",
+    "Win32_Networking_WinHttp",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_Security_Cryptography",
+    "Win32_Security_Cryptography_Catalog",
+    "Win32_Security_Cryptography_Sip",
+    "Win32_Security_WinTrust",
+    "Win32_Storage_FileSystem",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Controls",
+    "Win32_UI_Shell",
+    "Win32_UI_Accessibility",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+] }
+winreg = "0.56.0"
+windows-core = "0.101"

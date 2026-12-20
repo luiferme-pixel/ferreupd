@@ -1,0 +1,6 @@
+/target
+/dist
+/referencia
+__pycache__/
+# Notas internas de auditoria: no se publican
+AUDITORIA*.md

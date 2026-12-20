@@ -1,0 +1,27 @@
+1 ICON "ferreupd.ico"
+
+1 VERSIONINFO
+FILEVERSION @VERC@
+PRODUCTVERSION @VERC@
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "ferreupd (basado en WuMgr, DavidXanatos)"
+      VALUE "FileDescription", "Gestor de Windows Update (port a Rust de WuMgr)"
+      VALUE "FileVersion", "@VER@"
+      VALUE "InternalName", "ferreupd"
+      VALUE "LegalCopyright", "GPL-3.0 - basado en WuMgr (c) DavidXanatos 2018-2020"
+      VALUE "OriginalFilename", "ferreupd.exe"
+      VALUE "ProductName", "ferreupd"
+      VALUE "ProductVersion", "@VER@"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

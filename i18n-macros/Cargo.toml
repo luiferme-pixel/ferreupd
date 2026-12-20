@@ -1,0 +1,20 @@
+[package]
+name = "ferreupd-i18n"
+version = "0.1.0"
+edition = "2024"
+# let-chains, `<[T]>::as_chunks` y `is_multiple_of`.
+rust-version = "1.88"
+description = "Macros t!/tf! de ferreupd: traducciones de lang/*.po incrustadas al compilar"
+license = "GPL-3.0-only"
+publish = false
+
+[lints]
+workspace = true
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1.0.107"
+quote = "1.0.47"
+syn = { version = "2.0.119", default-features = false, features = ["parsing", "proc-macro", "printing"] }
