@@ -1,5 +1,7 @@
 # Traducciones de ferreupd
 
+**Español** · [English](README.en.md)
+
 Cada idioma es un fichero `<código>.po` de esta carpeta. Al compilar, sus frases se
 incrustan en `ferreupd.exe`: el programa no necesita ningún fichero aparte, y el
 desplegable **Opciones → Idioma / Language** muestra todos los idiomas que haya aquí.

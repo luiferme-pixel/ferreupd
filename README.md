@@ -1,5 +1,7 @@
 # ferreupd — port a Rust de WuMgr
 
+**Español** · [English](README.en.md)
+
 Port a Rust de [WuMgr](https://github.com/DavidXanatos/wumgr) (GPL-3.0, DavidXanatos), el gestor de
 Windows Update basado en la API COM del Agente de Windows Update (`WUApiLib`).
 
